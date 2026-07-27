@@ -20,10 +20,10 @@
     {
       "id": "revisao-espacada-editor-navegador-devtools",
       "habilidade": "distinguir-editor-navegador-devtools",
-      "agendamento": "ao_retomar_html_css_javascript",
-      "status": "pendente",
-      "motivo": "A habilidade foi demonstrada autonomamente; convém verificar sua transferência em um problema real de página.",
-      "atividade": "Apresentar um problema visual ou erro de execução e pedir qual ferramenta usar, onde investigar e em qual arquivo salvar uma correção persistente."
+      "agendamento": "concluida_em_2026-07-24",
+      "status": "concluida",
+      "motivo": "Ao preparar o início de DOM, identificou sem pistas o navegador como ambiente de execução da página, o DevTools como local de investigação de erros e o editor como local da correção persistente.",
+      "atividade": "Nenhuma revisão isolada; retomar naturalmente durante a primeira depuração de DOM."
     },
     {
       "id": "revisao-contextual-fluxo-git-basico",
@@ -32,6 +32,46 @@
       "status": "pendente",
       "motivo": "O estudante relata domínio operacional e pediu para não repetir exercícios básicos; a verificação deve ocorrer apenas em contexto real.",
       "atividade": "Antes de um commit real e autorizado, pedir que antecipe o que está staged, o que o commit registrará localmente e o que um push publicará."
+    },
+    {
+      "id": "revisao-espacada-escopo-lexico-javascript",
+      "habilidade": "compreender-escopo-lexico-javascript",
+      "agendamento": "a_partir_de_2026-07-31",
+      "status": "pendente",
+      "motivo": "Após correções guiadas nas primeiras variações, identificou autonomamente visibilidade e sombreamento em escopos aninhados; falta verificar retenção espaçada.",
+      "atividade": "Em um novo trecho de JavaScript, prever quais nomes ficam visíveis em escopos global, de função e de bloco, incluindo um nome sombreado."
+    },
+    {
+      "id": "revisao-espacada-selecao-alteracao-dom",
+      "habilidade": "selecionar-e-alterar-elementos-dom",
+      "agendamento": "a_partir_de_2026-07-31",
+      "status": "pendente",
+      "motivo": "Depois de correções guiadas nos conceitos iniciais, integrou autonomamente querySelectorAll, for...of e textContent numa nova variação; falta verificar retenção espaçada.",
+      "atividade": "Em outro HTML, selecionar um elemento por id e vários por classe, distinguir elemento de texto e alterar propriedades sem estrutura pronta."
+    },
+    {
+      "id": "revisao-espacada-evento-clique-dom",
+      "habilidade": "registrar-evento-de-clique-dom",
+      "agendamento": "a_partir_de_2026-07-31",
+      "status": "pendente",
+      "motivo": "Após uma introdução guiada, integrou autonomamente seleção, callback e addEventListener e previu o efeito de executar a função durante o registro; falta verificar retenção espaçada.",
+      "atividade": "Em outro HTML, registrar sem estrutura pronta uma callback de click que altere um elemento diferente do botão."
+    },
+    {
+      "id": "revisao-contextual-parametro-argumento-callback",
+      "habilidade": "distinguir-parametros-e-argumentos",
+      "agendamento": "na_proxima_retomada_de_eventos",
+      "status": "pendente",
+      "motivo": "Ao explicar addEventListener e o objeto de evento, continuou misturando argumento, parâmetro, item do for...of e objeto fornecido pelo navegador; corrigiu as distinções após orientação.",
+      "atividade": "Na retomada, pedir que identifique o parâmetro declarado na callback e o objeto de evento fornecido como argumento pelo navegador, usando nomes diferentes dos desta sessão."
+    },
+    {
+      "id": "revisao-proxima-sessao-objeto-evento-dom",
+      "habilidade": "usar-objeto-de-evento-dom",
+      "agendamento": "proxima_sessao",
+      "status": "pendente",
+      "motivo": "Concluiu a distinção entre objeto de evento e target somente após pistas extensas e repetiu confusões entre type, target, callback, item da coleção e navegador.",
+      "atividade": "Recuperar sem consulta: quem cria e fornece o evento, o que o parâmetro recebe, o significado de type e target e a diferença entre target e target.value."
     },
     {
       "id": "revisao-autonoma-declaracao-reatribuicao",
@@ -322,6 +362,46 @@
       "resultado": "acerto_com_pistas_em_comando_real",
       "dominioAtribuido": 2,
       "evidencia": "Identificou autonomamente o programa e o script; com pistas graduais, separou opções do pwsh de parâmetros do script, reconheceu o caminho relativo à pasta atual e verificou no código que o resumidor lê, processa e exibe sem gravar."
+    },
+    {
+      "data": "2026-07-24",
+      "tipo": "checkpoint",
+      "habilidade": "compreender-escopo-lexico-javascript",
+      "resultado": "acerto_autonomo_apos_pistas",
+      "dominioAtribuido": 3,
+      "evidencia": "Após corrigir as distinções entre linha alcançada e execução bem-sucedida, ReferenceError e undefined e bloco e função, identificou autonomamente os nomes visíveis em três escopos aninhados e previu corretamente o sombreamento."
+    },
+    {
+      "data": "2026-07-24",
+      "tipo": "revisao_contextual",
+      "habilidade": "distinguir-editor-navegador-devtools",
+      "resultado": "acerto_autonomo",
+      "dominioAtribuido": 3,
+      "evidencia": "No diagnóstico anterior a DOM, associou corretamente execução da página ao navegador, investigação de erros ao DevTools e correção persistente ao editor."
+    },
+    {
+      "data": "2026-07-24",
+      "tipo": "checkpoint",
+      "habilidade": "selecionar-e-alterar-elementos-dom",
+      "resultado": "acerto_autonomo_apos_pistas",
+      "dominioAtribuido": 3,
+      "evidencia": "Após correções guiadas para seletores, referência ao elemento, textContent, querySelectorAll e sintaxe de for...of, escreveu sem pistas uma nova integração que seleciona todos os itens de uma classe, percorre cada elemento e altera seu texto."
+    },
+    {
+      "data": "2026-07-24",
+      "tipo": "checkpoint",
+      "habilidade": "registrar-evento-de-clique-dom",
+      "resultado": "acerto_autonomo_apos_introducao",
+      "dominioAtribuido": 3,
+      "evidencia": "Selecionou autonomamente botão e parágrafo, criou a função de alteração, registrou sua referência como callback de click e previu que incluir parênteses executaria a função no carregamento."
+    },
+    {
+      "data": "2026-07-24",
+      "tipo": "checkpoint",
+      "habilidade": "usar-objeto-de-evento-dom",
+      "resultado": "aplicacao_guiada",
+      "dominioAtribuido": 2,
+      "evidencia": "Após pistas graduais, reconstruiu uma integração com querySelectorAll, for...of, callback e target e distinguiu ao final que o parâmetro recebe o objeto de evento e target aponta para o elemento clicado; ainda confundiu repetidamente os papéis durante a explicação."
     }
   ],
   "regra": "Agendar revisões de forma adaptativa após evidências de aprendizagem; aproximar após erro e ampliar após recuperação autônoma."

@@ -36,7 +36,7 @@
     {
       "id": "distinguir-editor-navegador-devtools",
       "dominio": 3,
-      "evidencia": "Distinguiu autonomamente edição no VS Code, interpretação e renderização no navegador e inspeção temporária no DevTools; explicou que extensões não são necessárias para o navegador abrir HTML e previu corretamente que alterações feitas apenas no DevTools desaparecem após recarregar."
+      "evidencia": "Distinguiu autonomamente edição no VS Code, interpretação e renderização no navegador e inspeção temporária no DevTools; explicou que extensões não são necessárias para o navegador abrir HTML e previu corretamente que alterações feitas apenas no DevTools desaparecem após recarregar. Em 2026-07-24, recuperou sem pistas os mesmos papéis ao diagnosticar uma alteração de JavaScript que não aparecia na página: execução no navegador, investigação no DevTools e correção permanente no editor."
     },
     {
       "id": "usar-fluxo-git-basico",
@@ -64,6 +64,26 @@
       "evidencia": "Em 2026-07-22, na segunda variação e sem pistas, classificou corretamente declarações com let e const, reatribuição válida de let, tentativa inválida de reatribuir const e redeclaração inválida de let no mesmo escopo."
     },
     {
+      "id": "compreender-escopo-lexico-javascript",
+      "dominio": 3,
+      "evidencia": "Em 2026-07-24, após corrigir com pistas a diferença entre linha alcançada, ReferenceError e undefined e entre escopo de função e de bloco, identificou autonomamente os nomes visíveis em três níveis aninhados e previu corretamente o sombreamento de uma variável global por outra local."
+    },
+    {
+      "id": "selecionar-e-alterar-elementos-dom",
+      "dominio": 3,
+      "evidencia": "Em 2026-07-24, após correções guiadas para seletor de id, referência ao elemento, textContent como propriedade, querySelectorAll e declaração do item no for...of, integrou autonomamente uma nova variação: selecionou todos os elementos de uma classe, percorreu a NodeList e alterou o texto de cada elemento."
+    },
+    {
+      "id": "registrar-evento-de-clique-dom",
+      "dominio": 3,
+      "evidencia": "Em 2026-07-24, após distinguir com orientação o elemento ouvinte do método addEventListener e referência de função de chamada, selecionou autonomamente botão e parágrafo, criou uma função que altera textContent, registrou-a como callback de click sem parênteses e previu que usar parênteses executaria a função no carregamento."
+    },
+    {
+      "id": "usar-objeto-de-evento-dom",
+      "dominio": 2,
+      "evidencia": "Em 2026-07-24, reconheceu com orientação que o navegador fornece o objeto de evento à callback, que o parâmetro recebe esse objeto, que type descreve o evento e que target aponta para o elemento que o originou. Reconstruiu o código integrado após pistas graduais, mas ainda confundiu repetidamente navegador, addEventListener, item do for...of, objeto de evento e target; ao final distinguiu corretamente objeto de evento de botão clicado."
+    },
+    {
       "id": "avaliar-comparacoes-booleanas",
       "dominio": 3,
       "evidencia": "Previu autonomamente que 17 >= 18 produz false do tipo boolean e explicou a condição usando experiência prévia com lógica SQL."
@@ -86,7 +106,7 @@
     {
       "id": "distinguir-parametros-e-argumentos",
       "dominio": 2,
-      "evidencia": "Em 2026-07-22, identificou sintaticamente nome da função, parâmetro e argumento na função pagar; após pistas extensas e uma versão com nomes diferentes, explicou que o argumento pedidos guarda a coleção e que esse valor é recebido pelo parâmetro. Ainda precisa recuperar esse fluxo sem ajuda."
+      "evidencia": "Em 2026-07-22, identificou sintaticamente nome da função, parâmetro e argumento na função pagar; após pistas extensas e uma versão com nomes diferentes, explicou que o argumento pedidos guarda a coleção e que esse valor é recebido pelo parâmetro. Em 2026-07-24, chamou inicialmente a callback de parâmetro, mas corrigiu com orientação que a referência da função é passada como argumento ao addEventListener. Ainda precisa recuperar essa distinção sem ajuda."
     },
     {
       "id": "explicar-fluxo-de-uma-funcao",
@@ -150,10 +170,10 @@
     }
   ],
   "ultimaSessao": {
-    "data": "2026-07-23",
+    "data": "2026-07-24",
     "modulo": "04-javascript",
-    "foco": "Decomposição contextual de um comando PowerShell real e planejamento da próxima etapa de JavaScript",
-    "resultado": "Decompôs o comando real do resumidor com pistas graduais: identificou programa e arquivo, separou opções do `pwsh` de parâmetros do script, reconheceu o caminho relativo à pasta atual e verificou no código que o script lê, processa e exibe sem gravar. A habilidade permanece no nível 2 e volta apenas em contexto real; não há revisão isolada obrigatória antes de avançar.",
-    "proximaAtividade": "Iniciar conteúdo novo de escopo em JavaScript com um diagnóstico curto: prever quais variáveis podem ser acessadas dentro e fora de uma função e de um bloco, antes de apresentar a explicação."
+    "foco": "Escopo léxico, manipulação do DOM, evento de clique e objeto de evento",
+    "resultado": "Consolidou escopo léxico, seleção e alteração de elementos e registro básico de click no nível 3. No objeto de evento, alcançou aplicação guiada: distinguiu ao final o objeto recebido pelo parâmetro do botão em target, mas precisou de pistas extensas para separar navegador, addEventListener, callback, argumento, parâmetro, item da coleção, type e target.",
+    "proximaAtividade": "Retomar o objeto de evento com recuperação curta de type e target; depois responder à variação já apresentada com input, prevendo target, target.value, textContent e o texto exibido antes de escrever novo código."
   }
 }

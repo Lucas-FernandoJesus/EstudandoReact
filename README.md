@@ -46,6 +46,9 @@ Este histórico é cumulativo. Cada nova etapa ou checkpoint realizado será reg
 | 2026-07-21 | Acumulador filtrado em array de objetos | Percorreu os cursos, somou apenas a duração dos disponíveis, previu corretamente o total `24` e explicou por que o curso indisponível não contribuiu. |
 | 2026-07-21 | Função integradora com array de objetos | Criou uma função que recebe cursos, filtra os disponíveis, acumula e retorna `24`; após pistas, distinguiu parâmetro, argumento, retorno e variável receptora. |
 | 2026-07-22 | Retomada guiada da função com array de pedidos | Após pistas extensas, corrigiu coleção/item e os acessos às propriedades; rastreou autonomamente as repetições restantes e chegou ao retorno `100`. O fluxo argumento-parâmetro permanece em revisão. |
+| 2026-07-24 | Escopo léxico em JavaScript | Após corrigir com pistas `ReferenceError`, `undefined` e as fronteiras de bloco e função, identificou autonomamente nomes visíveis em três escopos aninhados e previu corretamente o sombreamento. |
+| 2026-07-24 | Seleção e alteração de elementos no DOM | Após uma introdução guiada, integrou autonomamente `querySelectorAll()`, `for...of` e `textContent` para selecionar e alterar todos os elementos de uma classe. |
+| 2026-07-24 | Primeiro evento de clique no DOM | Selecionou os elementos, criou uma função que altera o texto, registrou sua referência com `addEventListener()` e previu o efeito de chamar a função durante o registro. |
 
 ## Metodologia de aprendizagem
 
