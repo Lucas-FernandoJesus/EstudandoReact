@@ -1,10 +1,28 @@
-# Estudando React
+# Learning React — Study Journal
+
+🇺🇸 [English](#-english) · 🇧🇷 [Português](#-português)
+
+## 🇺🇸 English
+
+My personal learning journal for web development, going from JavaScript fundamentals to React applications and full-stack integration. Each completed step is recorded with the evidence of what I learned.
+
+### Features
+
+- Learning path: HTML/CSS → JavaScript/TypeScript → React/Tailwind → Node.js/APIs → SQL/PostgreSQL → auth, security and tests
+- Progress and review queue tracked in JSON files
+- Cumulative log of completed steps
+
+### Tech stack
+
+JavaScript · TypeScript · React (in progress)
+
+## 🇧🇷 Português
 
 Repositório pessoal dedicado ao aprendizado progressivo de desenvolvimento web, partindo dos fundamentos de JavaScript até a criação de aplicações com React e a integração full-stack.
 
 > Este projeto está em desenvolvimento e funciona como um diário de aprendizagem. O foco atual e o ponto de retomada são mantidos na fonte operacional de progresso.
 
-## Objetivo
+### Objetivo
 
 Construir uma base sólida em programação para desenvolver projetos próprios, preparar um portfólio e buscar oportunidades profissionais como desenvolvedor ou freelancer.
 
@@ -18,7 +36,7 @@ A trilha foi organizada para avançar de forma gradual por:
 - autenticação, segurança e testes;
 - integração e entrega de aplicações full-stack.
 
-## Progresso atual
+### Progresso atual
 
 O estado operacional não é duplicado neste arquivo para evitar resumos desatualizados. Consulte:
 
@@ -26,7 +44,7 @@ O estado operacional não é duplicado neste arquivo para evitar resumos desatua
 - o [`progresso atual`](learning/state/progresso.json) para módulo, última sessão e ponto de retomada;
 - a [`fila de revisões`](learning/state/revisoes.json) para práticas pendentes.
 
-## Histórico de etapas concluídas
+### Histórico de etapas concluídas
 
 Este histórico é cumulativo. Cada nova etapa ou checkpoint realizado será registrado em uma nova linha ao final da tabela, preservando todos os registros anteriores. “Concluída” significa que a atividade descrita foi finalizada com a evidência indicada; não significa necessariamente domínio consolidado. O nível de domínio e as revisões pendentes permanecem nas fontes canônicas de `learning/state/`.
 
@@ -50,7 +68,7 @@ Este histórico é cumulativo. Cada nova etapa ou checkpoint realizado será reg
 | 2026-07-24 | Seleção e alteração de elementos no DOM | Após uma introdução guiada, integrou autonomamente `querySelectorAll()`, `for...of` e `textContent` para selecionar e alterar todos os elementos de uma classe. |
 | 2026-07-24 | Primeiro evento de clique no DOM | Selecionou os elementos, criou uma função que altera o texto, registrou sua referência com `addEventListener()` e previu o efeito de chamar a função durante o registro. |
 
-## Metodologia de aprendizagem
+### Metodologia de aprendizagem
 
 O estudo segue uma abordagem prática e orientada por evidências:
 
@@ -63,7 +81,7 @@ O estudo segue uma abordagem prática e orientada por evidências:
 
 O avanço não depende de um prazo fixo. Cada habilidade é revisada até que possa ser aplicada em uma situação nova e explicada com pouca ou nenhuma ajuda.
 
-## Estrutura do repositório
+### Estrutura do repositório
 
 ```text
 .
@@ -88,7 +106,7 @@ O avanço não depende de um prazo fixo. Cada habilidade é revisada até que po
 └── README.md
 ```
 
-## Como acompanhar o projeto
+### Como acompanhar o projeto
 
 Não é necessário instalar dependências neste estágio. Para explorar o conteúdo:
 
@@ -98,7 +116,7 @@ Não é necessário instalar dependências neste estágio. Para explorar o conte
 4. acompanhe a evolução em [`learning/state`](learning/state);
 5. leia os registros das sessões em [`learning/logs`](learning/logs).
 
-## Preparar outra máquina
+### Preparar outra máquina
 
 Depois de clonar ou atualizar o repositório, execute na raiz:
 
@@ -125,6 +143,10 @@ cd EstudandoReact
 
 Substitua `URL_DO_REPOSITORIO` pela URL disponibilizada pelo GitHub após a criação do repositório.
 
-## Status
+### Status
 
 Em andamento. A estrutura e os conteúdos serão ampliados conforme o avanço na trilha e a criação dos primeiros projetos práticos.
+
+---
+
+**Lucas Fernando de Jesus** · [LinkedIn](https://www.linkedin.com/in/lucas-fernando-jesus) · [GitHub](https://github.com/Lucas-FernandoJesus)
