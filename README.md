@@ -86,25 +86,22 @@ O avanço não depende de um prazo fixo. Cada habilidade é revisada até que po
 ```text
 .
 ├── .agents/
-│   └── skills/                 # Metodologia e scripts reutilizáveis de tutoria
-├── .codex/
-│   ├── agents/                 # Especialistas somente leitura
-│   └── config.toml             # Limites de paralelismo e profundidade
+│   └── skills/                 # Metodologia de tutoria
 ├── learning/
 │   ├── INDEX.md                # Mapa de navegação sem duplicar o estado
-│   ├── audits/                 # Relatórios mensais, criados quando necessários
-│   ├── logs/                   # Registros das sessões de estudo
-│   ├── modules/                # Conteúdos e exercícios dos módulos
+│   ├── logs/                   # Registros das sessões (modelo em MODELO.md)
+│   ├── modules/                # Conteúdos, exercícios e projeto de cada módulo
 │   ├── state/                  # Perfil, progresso e revisões pendentes
 │   └── roadmap.md              # Sequência planejada de aprendizagem
-├── setup/                      # Preparação automatizada e verificável da máquina
-│   ├── install.cmd             # Entrada simples para preparar o ambiente
-│   ├── requirements-tools.txt  # Dependências Python das ferramentas
-│   └── setup-environment.ps1   # Bootstrap seguro para reexecução
+├── projetos/                   # Projetos construídos em cada módulo
 ├── .editorconfig               # Regras de codificação e finais de linha
 ├── AGENTS.md                   # Orientações para tutores de IA
 └── README.md
 ```
+
+### Ritmo de estudo
+
+Sessões curtas, de 20 a 30 minutos, 4 a 5 vezes por semana. Cada módulo tem um projeto pequeno e visível (no módulo de JavaScript, uma [lista de tarefas](learning/modules/04-javascript/projeto.md)), construído aos poucos com o que acabou de ser aprendido.
 
 ### Como acompanhar o projeto
 
@@ -118,21 +115,7 @@ Não é necessário instalar dependências neste estágio. Para explorar o conte
 
 ### Preparar outra máquina
 
-Depois de clonar ou atualizar o repositório, execute na raiz:
-
-```powershell
-.\setup\install.cmd
-```
-
-O bootstrap instala a distribuição ZIP oficial do PowerShell 7 em `%LOCALAPPDATA%\Programs\PowerShell` quando necessário, adiciona a versão ativa ao PATH do usuário, define `RemoteSigned` para esse usuário, cria uma `.venv`, instala as dependências fixadas e valida a skill e os scripts. Ele pode ser executado novamente sem recriar o que já estiver correto.
-
-O único pré-requisito externo é uma instalação oficial do Python 3.8 ou superior acessível como `python` ou `py`. O bootstrap não instala ou substitui o Python do computador; ele isola as dependências deste projeto na `.venv`.
-
-O `git pull` não executa o bootstrap automaticamente. Essa separação é intencional: executar código recém-baixado sem uma ação consciente seria um risco de segurança.
-
-A pasta `setup/` é uma receita pequena e versionada, necessária para preparar ou reparar o ambiente em qualquer máquina. Mantenha-a no projeto; os arquivos baixados durante a instalação são temporários e já são excluídos automaticamente pelo bootstrap.
-
-As configurações locais não são transferidas entre computadores. O Git transfere somente o bootstrap, as regras de codificação e a lista de dependências; execute o mesmo comando em cada máquina.
+Basta ter o [VS Code](https://code.visualstudio.com/), um navegador e, quando o módulo pedir, o [Node.js](https://nodejs.org/). Não há script de instalação.
 
 Para obter uma cópia local do repositório:
 

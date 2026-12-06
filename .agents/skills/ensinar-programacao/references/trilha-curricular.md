@@ -64,7 +64,7 @@ Integração frontend/backend, contratos de API, estados de carregamento e erro,
 2. Objetivos e vocabulário mínimo.
 3. Demonstrações análogas.
 4. Microexercícios.
-5. Exercício integrador sem solução incluída.
+5. Projeto pequeno do módulo (`projeto.md`), construído aos poucos, sem solução incluída.
 6. Revisão por evidências.
 7. Recuperação espaçada.
 8. Critério de avanço e próximos passos.

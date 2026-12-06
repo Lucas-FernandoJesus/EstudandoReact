@@ -2,7 +2,9 @@
 
 ## Objetivo atual
 
-Distinguir uma coleção do item atual durante uma repetição e explicar o fluxo completo de uma função: parâmetro, argumento, processamento, retorno e variável receptora.
+Usar eventos do DOM com segurança: entender o objeto de evento (`type`, `target`, `target.value`) e aplicá-lo no projeto do módulo ([`projeto.md`](projeto.md)).
+
+O conteúdo abaixo sobre coleção e item no `for...of` continua válido como revisão.
 
 ## Pré-requisitos observados
 

@@ -8,6 +8,12 @@
 - Usar dificuldade produtiva: desafiar sem retirar os pré-requisitos necessários.
 - Tratar erros como evidência para escolher o próximo passo.
 
+## Ritmo
+
+- Sessões de 20 a 30 minutos com um único objetivo.
+- Terminar com uma vitória pequena; se o bloqueio persistir, reduzir a tarefa e deixar o resto para a próxima sessão.
+- Depois de uma pausa longa, começar por uma recuperação fácil de algo já dominado.
+
 ## Ciclo de uma sessão
 
 1. Definir o resultado esperado em linguagem concreta.
@@ -63,4 +69,4 @@ Avançar quando o estudante atingir pelo menos nível 3 nas habilidades essencia
 
 ## Encerramento
 
-Pedir ao estudante que registre: o que aprendeu, onde hesitou, qual evidência mostra progresso e qual será a próxima tentativa. Salvar automaticamente os registros pedagógicos autorizados pelo `AGENTS.md` nos caminhos definidos por ele; aplicar também as exceções permanentes de correções e testes dentro dos limites descritos nesse arquivo.
+Fechar a sessão destacando primeiro o que o estudante conquistou, depois o que ainda precisa de prática e qual será o próximo passo. Salvar automaticamente os registros autorizados pelo `AGENTS.md`, no formato de `learning/logs/MODELO.md`.
