@@ -2,7 +2,7 @@
 
 ## Objetivo atual
 
-Usar eventos do DOM com segurança: entender o objeto de evento (`type`, `target`, `target.value`) e aplicá-lo no projeto do módulo ([`projeto.md`](projeto.md)).
+Usar eventos do DOM com segurança: entender o objeto de evento (`type`, `target`, `target.value`) e aplicá-lo no [desafio 05 — cartão de visita ao vivo](desafios/05-cartao-de-visita-ao-vivo.md).
 
 O conteúdo abaixo sobre coleção e item no `for...of` continua válido como revisão.
 

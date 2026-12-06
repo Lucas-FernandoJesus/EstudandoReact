@@ -11,7 +11,7 @@ Copie esta estrutura para `YYYY-MM-DD.md`. Escreva de forma curta e encorajadora
 ## Conquistas
 
 - O que você conseguiu fazer sozinho ou entendeu de verdade hoje.
-- Melhorias feitas no projeto do módulo.
+- Requisitos do projeto-desafio que ficaram prontos.
 
 ## Para praticar
 

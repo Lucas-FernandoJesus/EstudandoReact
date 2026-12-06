@@ -5,7 +5,7 @@ Este arquivo mantém somente a sequência curricular estável. O estado operacio
 ## Como este roteiro funciona
 
 - A progressão será baseada em evidências das suas tentativas, não em prazo fixo.
-- Cada módulo começa com um diagnóstico curto e termina com um projeto pequeno e visível, construído aos poucos ao longo do módulo.
+- Cada conteúdo termina com um projeto-desafio que você desenvolve sozinho, e cada módulo termina com um projeto final que junta tudo. Veja os [desafios do módulo de JavaScript](modules/04-javascript/desafios/README.md).
 - Sessões curtas: 20 a 30 minutos, 4 a 5 vezes por semana.
 - Exercícios não incluem respostas. O tutor oferece pistas graduais e exemplos análogos.
 - Nenhum código, exercício ou módulo será criado ou alterado sem autorização; registros de progresso seguem a exceção automática definida em `AGENTS.md`.

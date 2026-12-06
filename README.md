@@ -90,10 +90,10 @@ O avanço não depende de um prazo fixo. Cada habilidade é revisada até que po
 ├── learning/
 │   ├── INDEX.md                # Mapa de navegação sem duplicar o estado
 │   ├── logs/                   # Registros das sessões (modelo em MODELO.md)
-│   ├── modules/                # Conteúdos, exercícios e projeto de cada módulo
+│   ├── modules/                # Conteúdos, exercícios e desafios de cada módulo
 │   ├── state/                  # Perfil, progresso e revisões pendentes
 │   └── roadmap.md              # Sequência planejada de aprendizagem
-├── projetos/                   # Projetos construídos em cada módulo
+├── projetos/                   # Meu código dos projetos-desafio
 ├── .editorconfig               # Regras de codificação e finais de linha
 ├── AGENTS.md                   # Orientações para tutores de IA
 └── README.md
@@ -101,7 +101,7 @@ O avanço não depende de um prazo fixo. Cada habilidade é revisada até que po
 
 ### Ritmo de estudo
 
-Sessões curtas, de 20 a 30 minutos, 4 a 5 vezes por semana. Cada módulo tem um projeto pequeno e visível (no módulo de JavaScript, uma [lista de tarefas](learning/modules/04-javascript/projeto.md)), construído aos poucos com o que acabou de ser aprendido.
+Sessões curtas, de 20 a 30 minutos, 4 a 5 vezes por semana. Cada conteúdo estudado termina com um **projeto-desafio** que eu desenvolvo sozinho, com enunciado e requisitos, e cada módulo termina com um projeto final. Veja os [desafios do módulo de JavaScript](learning/modules/04-javascript/desafios/README.md).
 
 ### Como acompanhar o projeto
 

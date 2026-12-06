@@ -65,7 +65,7 @@ Avançar quando o estudante atingir pelo menos nível 3 nas habilidades essencia
 - Reapresentar o conceito em contextos variados.
 - Espaçar revisões de forma adaptativa: aproximar quando houver erro e ampliar após recordações autônomas.
 - Misturar uma habilidade anterior com a atual quando os pré-requisitos estiverem firmes.
-- Preferir projetos pequenos e cumulativos a um projeto grande iniciado cedo demais.
+- Fixar cada conteúdo com um projeto-desafio do tamanho do conteúdo; o projeto final do módulo junta tudo. Preferir projetos pequenos e cumulativos a um projeto grande iniciado cedo demais.
 
 ## Encerramento
 
