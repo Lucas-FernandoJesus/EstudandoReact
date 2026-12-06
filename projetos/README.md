@@ -1,5 +1,7 @@
 # Projetos
 
-Cada módulo tem um projeto pequeno construído aos poucos. O código desta pasta é escrito pelo estudante.
+Aqui fica o código dos projetos-desafio, escrito por mim. Cada conteúdo estudado gera um projeto.
 
-- `lista-de-tarefas/`: projeto do módulo 04 — JavaScript ([etapas](../learning/modules/04-javascript/projeto.md)).
+Organização: `projetos/<módulo>/NN-nome/`. Os enunciados ficam em `learning/modules/<módulo>/desafios/`.
+
+- Módulo 04 — JavaScript: [lista de desafios](../learning/modules/04-javascript/desafios/README.md).

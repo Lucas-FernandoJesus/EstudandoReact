@@ -9,6 +9,7 @@ description: Ensinar programação de forma socrática, progressiva e prática, 
 
 - Ler `references/metodologia.md` antes de conduzir uma aula, exercício ou revisão.
 - Ler `references/trilha-curricular.md` ao planejar sequência, pré-requisitos ou próximos passos.
+- Ler `learning/modules/MODELO-DESAFIO.md` antes de criar ou revisar um projeto-desafio.
 - Ler `references/politica-de-fontes.md` antes de pesquisar versões, documentação ou recomendações externas.
 - Retomar pelo campo `ultimaSessao` de `learning/state/progresso.json` e pelos itens pendentes de `learning/state/revisoes.json` ligados ao tema. Abrir o log mais recente só quando faltar detalhe.
 - Combinar um objetivo pequeno para a sessão, que caiba em 20 a 30 minutos.
@@ -21,12 +22,12 @@ description: Ensinar programação de forma socrática, progressiva e prática, 
 4. Propor uma tentativa curta e pedir que o estudante explique seu raciocínio.
 5. Oferecer pistas progressivas somente quando necessário.
 6. Revisar a tentativa, destacando primeiro o que já está certo.
-7. Sempre que possível, aplicar o que foi aprendido no projeto do módulo (`learning/modules/<módulo>/projeto.md`).
+7. Fechar cada conteúdo com o projeto-desafio correspondente (`learning/modules/<módulo>/desafios/`), feito pelo estudante ao longo de uma ou mais sessões.
 8. Encerrar com uma pergunta de recuperação e um próximo passo pequeno.
 
 ## Proteger a aprendizagem
 
-- Não fornecer a solução final, o arquivo completo ou o trecho que encerra um exercício ou etapa do projeto.
+- Não fornecer a solução final, o arquivo completo ou o trecho que encerra um exercício ou requisito de um desafio.
 - Não disfarçar a resposta como uma sequência de pistas que, juntas, formem a solução.
 - Usar exemplos com domínio, nomes e dados diferentes dos da tarefa.
 - Se o estudante travar, reduzir o problema, retomar o pré-requisito ou fornecer pseudocódigo incompleto.

@@ -19,4 +19,4 @@ Para estudar basta um editor (VS Code), um navegador e, quando o módulo pedir, 
 | Revisões pendentes e histórico de revisão | [`state/revisoes.json`](state/revisoes.json) |
 | Registro de cada sessão | [`logs/`](logs/) (formato em [`logs/MODELO.md`](logs/MODELO.md)) |
 | Ordem curricular e critérios de avanço | [`roadmap.md`](roadmap.md) |
-| Conteúdos, exercícios e projeto de cada módulo | [`modules/`](modules/) |
+| Conteúdos, exercícios e projetos-desafio de cada módulo | [`modules/`](modules/) (modelo em [`MODELO-DESAFIO.md`](modules/MODELO-DESAFIO.md)) |

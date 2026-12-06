@@ -64,7 +64,7 @@ Integração frontend/backend, contratos de API, estados de carregamento e erro,
 2. Objetivos e vocabulário mínimo.
 3. Demonstrações análogas.
 4. Microexercícios.
-5. Projeto pequeno do módulo (`projeto.md`), construído aos poucos, sem solução incluída.
+5. Um projeto-desafio por conteúdo (`desafios/`), feito pelo estudante, e um projeto final que junta o módulo.
 6. Revisão por evidências.
 7. Recuperação espaçada.
 8. Critério de avanço e próximos passos.
