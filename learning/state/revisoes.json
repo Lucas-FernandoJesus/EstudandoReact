@@ -4,9 +4,9 @@
     {
       "id": "revisao-autonoma-decompor-comando-powershell",
       "habilidade": "decompor-comando-powershell",
-      "agendamento": "em_contexto_real_de_projeto",
-      "status": "pendente",
-      "motivo": "Em 2026-07-23, decompôs um comando real do projeto com pistas graduais; falta confirmar aplicação autônoma, mas a habilidade não bloqueia o avanço.",
+      "agendamento": "dispensada_em_2026-12-06",
+      "status": "dispensada",
+      "motivo": "Em 2026-07-23, decompôs um comando real do projeto com pistas graduais; falta confirmar aplicação autônoma, mas a habilidade não bloqueia o avanço. Em 2026-12-06, dispensada: o projeto deixou de usar scripts PowerShell e o foco passou a ser JavaScript.",
       "atividade": "Na próxima necessidade real, antecipar programa, opções, valores, base do caminho e efeitos antes de executar; não repetir exercícios isolados de PowerShell."
     },
     {

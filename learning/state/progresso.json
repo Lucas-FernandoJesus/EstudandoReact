@@ -17,6 +17,7 @@
     { "id": "11-seguranca-qualidade", "status": "planejado", "dominio": null },
     { "id": "12-fullstack-entrega", "status": "planejado", "dominio": null }
   ],
+  "projetoDoModulo": { "modulo": "04-javascript", "arquivo": "learning/modules/04-javascript/projeto.md", "nome": "Lista de tarefas", "etapaAtual": 1 },
   "habilidadesObservadas": [
     {
       "id": "identificar-partes-de-um-caminho",
@@ -174,6 +175,6 @@
     "modulo": "04-javascript",
     "foco": "Escopo léxico, manipulação do DOM, evento de clique e objeto de evento",
     "resultado": "Consolidou escopo léxico, seleção e alteração de elementos e registro básico de click no nível 3. No objeto de evento, alcançou aplicação guiada: distinguiu ao final o objeto recebido pelo parâmetro do botão em target, mas precisou de pistas extensas para separar navegador, addEventListener, callback, argumento, parâmetro, item da coleção, type e target.",
-    "proximaAtividade": "Retomar o objeto de evento com recuperação curta de type e target; depois responder à variação já apresentada com input, prevendo target, target.value, textContent e o texto exibido antes de escrever novo código."
+    "proximaAtividade": "Depois da pausa desde 2026-07-24: sessão curta de retomada. Fazer a etapa 1 do projeto do módulo (página da lista de tarefas, só HTML e CSS) como vitória rápida; na sessão seguinte, recuperar `type` e `target` do objeto de evento e fazer a etapa 2 (mostrar o texto digitado com `target.value`)."
   }
 }

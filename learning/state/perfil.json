@@ -4,7 +4,7 @@
   "idioma": "pt-BR",
   "objetivoGeral": "Compreender JavaScript para avançar para React e criar projetos visando uma vaga como programador ou atuação como freelancer.",
   "experienciaAnterior": "Já criou uma landing page estática com HTML e CSS, usando Flexbox, responsividade, imagens, links e listas; trabalha com lógica SQL e CASE; iniciou fundamentos de JavaScript em 2026-07-20; não declarou experiência prática com Tailwind.",
-  "tempoDisponivel": "Disponibilidade pretendida todos os dias, das 19h30 às 22h30; manter um dia semanal de carga leve ou descanso conforme necessidade.",
+  "tempoDisponivel": "Meta de 20 a 30 minutos por sessão, 4 a 5 vezes por semana, no período da noite. Sessões curtas e frequentes são preferíveis a sessões longas: o estudante desanima com cargas grandes.",
   "preferencias": {
     "solucoesCompletasDeExercicios": false,
     "exemplosAnalogos": true,
@@ -14,8 +14,6 @@
     "praticaAtiva": true,
     "salvarRespostasAutomaticamente": true,
     "salvarProgressoAutomaticamente": true,
-    "corrigirInconsistenciasAutomaticamente": true,
-    "executarTestesSolicitadosSemNovaAutorizacao": true,
     "formatoRegistroRespostas": "learning/logs/YYYY-MM-DD.md",
     "escopoSalvamentoAutomatico": [
       "learning/logs/YYYY-MM-DD.md",
@@ -23,22 +21,23 @@
       "learning/state/revisoes.json",
       "README.md#Histórico de etapas concluídas"
     ],
-    "alteracoesForaDoEscopoExigemAutorizacao": true
+    "alteracoesForaDoEscopoExigemAutorizacao": true,
+    "sessoesCurtas": true,
+    "projetoVisivelPorModulo": true,
+    "logsComConquistasPrimeiro": true,
+    "semRevisoesIsoladasDeFerramentas": true
   },
   "restricoes": {
     "exigirAutorizacaoParaAlterarCodigoDeExercicio": true,
     "exigirAutorizacaoParaInstalarOuAtualizar": true,
     "exigirAutorizacaoParaAcoesExternasOuDestrutivas": true,
     "excecoesPermanentes": [
-      "salvamento de progresso nos caminhos autorizados",
-      "auditoria mensal com relatório sem aplicação automática",
-      "correções comprovadas nos arquivos de ensino e suporte",
-      "execução de comandos e programas para testes solicitados"
+      "salvamento de progresso nos caminhos autorizados"
     ]
   },
   "ambienteObservado": {
     "sistema": "Windows",
-    "shell": "PowerShell 7 como padrão do projeto, com Windows PowerShell 5.1 como compatibilidade",
+    "shell": "PowerShell (não é foco de estudo; usar apenas quando uma tarefa exigir)",
     "diretorioInicialmenteVazio": true,
     "repositorioGitInicializado": true,
     "ferramentas": {
@@ -46,19 +45,11 @@
       "npm": "11.17.0",
       "npx": "11.17.0",
       "git": "2.55.0.windows.3",
-      "vscode": "1.129.1",
-      "powershell": "7.6.4",
-      "windowsPowerShell": "5.1.22621.6133",
-      "python": "3.14.6",
-      "pipVenv": "26.1.2",
-      "pyyamlVenv": "6.0.3"
+      "vscode": "1.129.1"
     },
     "observacoes": [
-      "PowerShell 7 foi instalado no perfil do usuário em AppData Local e adicionado ao PATH do usuário; não afeta outras máquinas nem outras contas.",
-      "A política RemoteSigned foi persistida no escopo CurrentUser.",
-      "As dependências Python de ferramentas ficam isoladas em .venv e são recriadas por setup\\install.cmd.",
-      "Os scripts .ps1 usam UTF-8 com BOM para manter compatibilidade com Windows PowerShell 5.1."
+      "Em 2026-12-06 o projeto foi simplificado: auditoria mensal, subagentes e scripts de preparação em PowerShell/Python foram removidos. Para estudar bastam VS Code, navegador e Node.js."
     ]
   },
-  "atualizadoEm": "2026-07-22"
+  "atualizadoEm": "2026-12-06"
 }

@@ -5,7 +5,8 @@ Este arquivo mantém somente a sequência curricular estável. O estado operacio
 ## Como este roteiro funciona
 
 - A progressão será baseada em evidências das suas tentativas, não em prazo fixo.
-- Cada módulo começa com um diagnóstico curto e termina com uma aplicação autônoma.
+- Cada módulo começa com um diagnóstico curto e termina com um projeto pequeno e visível, construído aos poucos ao longo do módulo.
+- Sessões curtas: 20 a 30 minutos, 4 a 5 vezes por semana.
 - Exercícios não incluem respostas. O tutor oferece pistas graduais e exemplos análogos.
 - Nenhum código, exercício ou módulo será criado ou alterado sem autorização; registros de progresso seguem a exceção automática definida em `AGENTS.md`.
 
@@ -31,4 +32,4 @@ Uma habilidade essencial estará pronta para avanço quando você conseguir apli
 
 ## Como retomar
 
-Execute primeiro o resumidor de contexto da skill `ensinar-programacao`. Consulte o [índice de aprendizagem](INDEX.md) apenas para localizar uma fonte mais detalhada quando o resumo não bastar. Assim, o roteiro não replica informações que mudam a cada sessão.
+Leia `ultimaSessao` em [`state/progresso.json`](state/progresso.json) e combine um objetivo pequeno para a sessão. Consulte o [índice de aprendizagem](INDEX.md) apenas para localizar uma fonte mais detalhada. Assim, o roteiro não replica informações que mudam a cada sessão.
