@@ -24,7 +24,7 @@
       { "id": "01-calculadora-de-ingresso", "status": "opcional" },
       { "id": "02-conversor-de-unidades", "status": "opcional" },
       { "id": "03-boletim-da-turma", "status": "opcional" },
-      { "id": "04-cartao-de-perfil", "status": "nao_iniciado", "requisitosConcluidos": [] },
+      { "id": "04-cartao-de-perfil", "status": "em_andamento", "requisitosConcluidos": [1] },
       { "id": "05-cartao-de-visita-ao-vivo", "status": "nao_iniciado", "requisitosConcluidos": [] },
       { "id": "06-bloco-de-notas", "status": "planejado" },
       { "id": "07-buscador-de-cep", "status": "planejado" },
@@ -184,10 +184,10 @@
     }
   ],
   "ultimaSessao": {
-    "data": "2026-07-24",
+    "data": "2026-12-06",
     "modulo": "04-javascript",
-    "foco": "Escopo léxico, manipulação do DOM, evento de clique e objeto de evento",
-    "resultado": "Consolidou escopo léxico, seleção e alteração de elementos e registro básico de click no nível 3. No objeto de evento, alcançou aplicação guiada: distinguiu ao final o objeto recebido pelo parâmetro do botão em target, mas precisou de pistas extensas para separar navegador, addEventListener, callback, argumento, parâmetro, item da coleção, type e target.",
-    "proximaAtividade": "Depois da pausa desde 2026-07-24: começar pelo desafio 04 (cartão de perfil dinâmico), que usa DOM já estudado e o HTML/CSS que o estudante domina, como vitória rápida. Em seguida, recuperar `type` e `target` do objeto de evento e iniciar o desafio 05 (cartão de visita ao vivo), que usa `target.value`."
+    "foco": "Desafio 04 (cartão de perfil dinâmico), requisito 1: estrutura HTML/CSS com textos vazios",
+    "resultado": "Concluiu o requisito 1 com pistas leves: estrutura semântica, classes para todos os campos dinâmicos e textos, src, href e itens da lista esvaziados. Explicou que o HTML vazio comprova que o JS preenche o cartão. Associou a lista a um laço, mas pensou inicialmente em formulário em vez do array do objeto.",
+    "proximaAtividade": "Requisito 2 do desafio 04: criar o objeto perfil no index.js (nome, cargo, cidade, URL da foto, URL do GitHub e array de habilidades). Código em projetos/04-javascript/04-cartao-de-perfil/."
   }
 }

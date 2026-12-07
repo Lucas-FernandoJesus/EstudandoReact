@@ -67,6 +67,7 @@ Este histórico é cumulativo. Cada nova etapa ou checkpoint realizado será reg
 | 2026-07-24 | Escopo léxico em JavaScript | Após corrigir com pistas `ReferenceError`, `undefined` e as fronteiras de bloco e função, identificou autonomamente nomes visíveis em três escopos aninhados e previu corretamente o sombreamento. |
 | 2026-07-24 | Seleção e alteração de elementos no DOM | Após uma introdução guiada, integrou autonomamente `querySelectorAll()`, `for...of` e `textContent` para selecionar e alterar todos os elementos de uma classe. |
 | 2026-07-24 | Primeiro evento de clique no DOM | Selecionou os elementos, criou uma função que altera o texto, registrou sua referência com `addEventListener()` e previu o efeito de chamar a função durante o registro. |
+| 2026-12-06 | Desafio 04, requisito 1: estrutura do cartão de perfil | Montou o cartão em HTML/CSS com classes para cada campo dinâmico, esvaziou textos, `src`, `href` e a lista, e explicou que o HTML vazio comprova que o JavaScript preenche o cartão. |
 
 ### Metodologia de aprendizagem
 
