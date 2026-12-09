@@ -68,6 +68,7 @@ Este histórico é cumulativo. Cada nova etapa ou checkpoint realizado será reg
 | 2026-07-24 | Seleção e alteração de elementos no DOM | Após uma introdução guiada, integrou autonomamente `querySelectorAll()`, `for...of` e `textContent` para selecionar e alterar todos os elementos de uma classe. |
 | 2026-07-24 | Primeiro evento de clique no DOM | Selecionou os elementos, criou uma função que altera o texto, registrou sua referência com `addEventListener()` e previu o efeito de chamar a função durante o registro. |
 | 2026-12-06 | Desafio 04, requisito 1: estrutura do cartão de perfil | Montou o cartão em HTML/CSS com classes para cada campo dinâmico, esvaziou textos, `src`, `href` e a lista, e explicou que o HTML vazio comprova que o JavaScript preenche o cartão. |
+| 2026-12-09 | Desafio 04 concluído: cartão de perfil dinâmico | Preencheu textos com `textContent`, foto e link com `src` e `href`, gerou a lista com `for...of` + `createElement` + `appendChild` e mostrou o selo com `classList` + `if`. Trocou os dados do objeto, conferiu o cartão sem mexer no HTML e explicou a diferença entre o elemento selecionado e o texto dentro dele. |
 
 ### Metodologia de aprendizagem
 

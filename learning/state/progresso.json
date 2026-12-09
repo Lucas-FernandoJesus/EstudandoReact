@@ -19,12 +19,12 @@
   ],
   "desafios": {
     "indice": "learning/modules/04-javascript/desafios/README.md",
-    "atual": "04-cartao-de-perfil",
+    "atual": "05-cartao-de-visita-ao-vivo",
     "itens": [
       { "id": "01-calculadora-de-ingresso", "status": "opcional" },
       { "id": "02-conversor-de-unidades", "status": "opcional" },
       { "id": "03-boletim-da-turma", "status": "opcional" },
-      { "id": "04-cartao-de-perfil", "status": "em_andamento", "requisitosConcluidos": [1] },
+      { "id": "04-cartao-de-perfil", "status": "concluido", "concluidoEm": "2026-12-09", "requisitosConcluidos": [1, 2, 3, 4, 5, 6, 7] },
       { "id": "05-cartao-de-visita-ao-vivo", "status": "nao_iniciado", "requisitosConcluidos": [] },
       { "id": "06-bloco-de-notas", "status": "planejado" },
       { "id": "07-buscador-de-cep", "status": "planejado" },
@@ -184,10 +184,10 @@
     }
   ],
   "ultimaSessao": {
-    "data": "2026-12-06",
+    "data": "2026-12-09",
     "modulo": "04-javascript",
-    "foco": "Desafio 04 (cartão de perfil dinâmico), requisito 1: estrutura HTML/CSS com textos vazios",
-    "resultado": "Concluiu o requisito 1 com pistas leves: estrutura semântica, classes para todos os campos dinâmicos e textos, src, href e itens da lista esvaziados. Explicou que o HTML vazio comprova que o JS preenche o cartão. Associou a lista a um laço, mas pensou inicialmente em formulário em vez do array do objeto.",
-    "proximaAtividade": "Requisito 2 do desafio 04: criar o objeto perfil no index.js (nome, cargo, cidade, URL da foto, URL do GitHub e array de habilidades). Código em projetos/04-javascript/04-cartao-de-perfil/."
+    "foco": "Desafio 04 (cartão de perfil dinâmico), requisitos 2 a 7: objeto, textos, src/href, lista com laço, selo com classList e troca de dados. Desafio concluído.",
+    "resultado": "Concluiu os requisitos 2, 3, 4 e 5. Criou o objeto (chamado apresentacao), preencheu textos com textContent, identificou sozinho src e href e preencheu a lista com for...of + createElement + appendChild. Na lista precisou de pistas graduais: confundiu querySelector com createElement, esqueceu de guardar o retorno de createElement, inverteu caixa e item no appendChild e usou o array sem o caminho do objeto; corrigiu tudo e explicou o que roda dentro e fora do laço ao reorganizar o código. Removeu um require('react') que o autocompletar inseriu. Requisito 6: lembrou de display (sugeriu 'hide'; o valor é none), montou CSS com classe combinada sem espaço e if com classList.add; precisou de ajuste em document.querySelector, classe sem ponto no classList e em não deixar a classe extra fixa no HTML. Requisito 7: trocou os dados, explicou que o laço se adapta a qualquer quantidade de itens e que a variável guarda a tag enquanto textContent é o texto dentro dela.",
+    "proximaAtividade": "Iniciar o Desafio 05 (cartão de visita ao vivo, eventos): aula curta sobre addEventListener e o evento input, com exemplo análogo, e depois o requisito 1. Enunciado em learning/modules/04-javascript/desafios/05-cartao-de-visita-ao-vivo.md."
   }
 }

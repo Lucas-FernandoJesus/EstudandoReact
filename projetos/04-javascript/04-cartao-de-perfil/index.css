@@ -26,12 +26,15 @@ body {
   width: 600px;
   padding: 25px;
   gap: 30px;
+  align-items: center;
 }
 
 .card-imagem {
   width: 150px;
   height: 150px;
   border-radius: 50%;
+  align-items: center;
+  text-align: center;
 }
 
 .card-lista {
@@ -40,5 +43,13 @@ body {
   justify-content: space-between;
   align-items: center;
   text-align: center;
-  width: 130%;
+  width: 110%;
+}
+
+.card-disponivel {
+  display: none;
+}
+
+.card-disponivel.esta-disponivel {
+  display: inline-block;
 }
