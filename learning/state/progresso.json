@@ -25,7 +25,7 @@
       { "id": "02-conversor-de-unidades", "status": "opcional" },
       { "id": "03-boletim-da-turma", "status": "opcional" },
       { "id": "04-cartao-de-perfil", "status": "concluido", "concluidoEm": "2026-12-09", "requisitosConcluidos": [1, 2, 3, 4, 5, 6, 7] },
-      { "id": "05-cartao-de-visita-ao-vivo", "status": "em_andamento", "requisitosConcluidos": [1, 2, 3] },
+      { "id": "05-cartao-de-visita-ao-vivo", "status": "em_andamento", "requisitosConcluidos": [1, 2, 3, 4] },
       { "id": "06-bloco-de-notas", "status": "planejado" },
       { "id": "07-buscador-de-cep", "status": "planejado" },
       { "id": "08-projeto-final-gerenciador-de-tarefas", "status": "planejado" }
@@ -185,19 +185,24 @@
     {
       "id": "registrar-evento-input-dom",
       "dominio": 3,
-      "evidencia": "Em 2026-12-15, no Desafio 05, fez o campo nome atualizar o cartão a cada tecla com querySelector, uma função com evento.target.value e addEventListener('input', função) sem parênteses. Precisou de pistas graduais para separar o elemento que escuta do método, o elemento que mostra do texto digitado e value de textContent. Ao explicar o fluxo, descreveu o código como se todas as linhas rodassem a cada tecla. Ainda em 2026-12-15, aplicou sozinho e sem pistas o mesmo padrão (seleções, função com if/else para texto vazio e addEventListener) em profissão, telefone e e-mail. Ao revisar o momento de execução, identificou que as seleções rodam no carregamento e o miolo da função a cada tecla; precisou de ajuda para situar o addEventListener no carregamento."
+      "evidencia": "Em 2026-12-15, no Desafio 05, fez o campo nome atualizar o cartão a cada tecla com querySelector, uma função com evento.target.value e addEventListener('input', função) sem parênteses. Precisou de pistas graduais para separar o elemento que escuta do método, o elemento que mostra do texto digitado e value de textContent. Ao explicar o fluxo, descreveu o código como se todas as linhas rodassem a cada tecla. Ainda em 2026-12-15, aplicou sozinho e sem pistas o mesmo padrão (seleções, função com if/else para texto vazio e addEventListener) em profissão, telefone e e-mail. Ao revisar o momento de execução, identificou que as seleções rodam no carregamento e o miolo da função a cada tecla; precisou de ajuda para situar o addEventListener no carregamento. Na revisão seguinte, respondeu sem pistas que o addEventListener roda uma vez, quando a página abre."
     },
     {
       "id": "usar-if-else-com-texto-vazio",
       "dominio": 3,
       "evidencia": "Em 2026-12-15, após pistas para comparar o texto (evento.target.value) e não o elemento, e para atribuir o texto de exemplo ao textContent, aplicou autonomamente if (valor === \"\") / else em três campos. Explicou por que uma comparação colocada no textContent exibe true."
+    },
+    {
+      "id": "alternar-classe-com-add-remove",
+      "dominio": 2,
+      "evidencia": "Em 2026-12-15, no requisito 4 do Desafio 05, fez o contador ficar vermelho acima de 30 com classList.add e voltar com classList.remove, usando CSS com duas classes grudadas. Precisou de pistas para usar remove em vez de add no else, para não passar o id ao classList e para separar elemento (textContent) de valor (length)."
     }
   ],
   "ultimaSessao": {
     "data": "2026-12-15",
     "modulo": "04-javascript",
-    "foco": "Desafio 05 (cartão de visita ao vivo): aula curta sobre o evento input e requisitos 1, 2 e 3.",
-    "resultado": "Concluiu o requisito 1 (formulário com labels ligados, types tel/email e cartão com ids nome, profissao, telefone, email, iguais ao name dos inputs). Fez o campo nome atualizar o cartão a cada tecla. Precisou de pistas para: quem escuta vs. addEventListener, lado esquerdo/direito do = e value. Na explicação final, narrou o código de cima para baixo como se tudo rodasse a cada tecla e disse que a variável nome guarda o valor digitado. Na continuação, concluiu o requisito 3 no nome (texto de exemplo no HTML + if/else com evento.target.value === \"\"), após pistas para comparar o texto e não o elemento. Depois fez profissão, telefone e e-mail sozinho, concluindo os requisitos 2 e 3. Na revisão do momento de execução, acertou seleções (uma vez) e miolo da função (a cada tecla); faltou situar o addEventListener no carregamento. Pediu que todas as explicações usem um único exemplo: o prédio com o porteiro.",
-    "proximaAtividade": "Abrir com uma pergunta rápida: em que momento roda o addEventListener (contratar o porteiro)? Depois, requisito 4 do Desafio 05: contador '12/30 caracteres' no campo nome, vermelho ao passar de 30 (length + classList/style). Explicar usando apenas a analogia do prédio/porteiro."
+    "foco": "Desafio 05 (cartão de visita ao vivo): aula curta sobre o evento input e requisitos 1 a 4.",
+    "resultado": "Concluiu o requisito 1 (formulário com labels ligados, types tel/email e cartão com ids nome, profissao, telefone, email, iguais ao name dos inputs). Fez o campo nome atualizar o cartão a cada tecla. Precisou de pistas para: quem escuta vs. addEventListener, lado esquerdo/direito do = e value. Na explicação final, narrou o código de cima para baixo como se tudo rodasse a cada tecla e disse que a variável nome guarda o valor digitado. Na continuação, concluiu o requisito 3 no nome (texto de exemplo no HTML + if/else com evento.target.value === \"\"), após pistas para comparar o texto e não o elemento. Depois fez profissão, telefone e e-mail sozinho, concluindo os requisitos 2 e 3. Na revisão do momento de execução, acertou seleções (uma vez) e miolo da função (a cada tecla); faltou situar o addEventListener no carregamento. Pediu que todas as explicações usem um único exemplo: o prédio com o porteiro. Depois, respondeu sem pistas que o addEventListener roda no carregamento e concluiu o requisito 4 (contador N/30 com length, + e add/remove de classe, selecionado por id próprio). Precisou de pistas em: length como propriedade (tentou length.toString(...) e [valor].length), escrever no elemento e não no número, remove no else e id no querySelector e não no classList. Renomeou corNome por iniciativa própria.",
+    "proximaAtividade": "Requisito 5 do Desafio 05: três botões de cor mudam o fundo do cartão e o botão escolhido fica destacado (cores num array ou objeto no JS; type=\"button\" dentro do form). Explicar só com a analogia do prédio/porteiro."
   }
 }

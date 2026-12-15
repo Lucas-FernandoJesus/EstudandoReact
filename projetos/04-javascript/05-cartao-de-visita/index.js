@@ -1,11 +1,21 @@
 const nome = document.querySelector("#nome");
 const nomeFormulario = document.querySelector("#form-nome");
+const nomeTotalCaracteres = document.querySelector("#nomeTotalCaracteres");
 function atualizaNome(evento) {
+  const contaNome = evento.target.value.length;
+  if (contaNome > 30) {
+    nomeTotalCaracteres.classList.add("caracteres-vermelho");
+  } else {
+    nomeTotalCaracteres.classList.remove("caracteres-vermelho");
+  }
+
   if (evento.target.value === "") {
     nome.textContent = "Seu nome aqui";
   } else {
     nome.textContent = evento.target.value;
   }
+
+  nomeTotalCaracteres.textContent = contaNome + "/30 caracteres";
 }
 nomeFormulario.addEventListener("input", atualizaNome);
 

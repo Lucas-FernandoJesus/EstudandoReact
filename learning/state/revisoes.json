@@ -124,10 +124,18 @@
     {
       "id": "revisao-proxima-sessao-momento-de-execucao-evento",
       "habilidade": "registrar-evento-input-dom",
-      "agendamento": "proxima_sessao",
-      "status": "pendente",
+      "agendamento": "concluida_em_2026-12-15",
+      "status": "concluida",
       "motivo": "Em 2026-12-15, ao explicar o fluxo do campo nome, narrou todas as linhas como se rodassem a cada tecla e disse que a variável nome guarda o texto digitado. Ainda em 2026-12-15, acertou seleções (carregamento) e miolo da função (a cada tecla), mas incluiu o addEventListener entre o que roda a cada tecla.",
       "atividade": "Na próxima sessão, perguntar em que momento roda o addEventListener (contratar o porteiro) e pedir que marque, num bloco novo do próprio código, o que roda uma vez e o que roda a cada tecla."
+    },
+    {
+      "id": "revisao-contextual-elemento-vs-valor",
+      "habilidade": "alternar-classe-com-add-remove",
+      "agendamento": "no_requisito_5_do_desafio_05",
+      "status": "pendente",
+      "motivo": "Em 2026-12-15, trocou elemento e valor em textContent (escreveu no número contado) e passou um id ao classList.",
+      "atividade": "Antes de codar os botões de cor, pedir que diga qual variável é o elemento (onde se age) e qual é o valor (o que se coloca), e o que vai no querySelector e o que vai no classList."
     }
   ],
   "historico": [
@@ -426,6 +434,14 @@
       "resultado": "acerto_autonomo_apos_pistas",
       "dominioAtribuido": 3,
       "evidencia": "Depois do campo nome guiado, aplicou sozinho o padrão completo (seleções, if/else com texto vazio, addEventListener) em três campos novos, testando um por um."
+    },
+    {
+      "data": "2026-12-15",
+      "tipo": "checkpoint",
+      "habilidade": "registrar-evento-input-dom",
+      "resultado": "acerto_autonomo",
+      "dominioAtribuido": 3,
+      "evidencia": "Respondeu sem pistas que o addEventListener roda uma vez no carregamento, justificando com a analogia do porteiro."
     }
   ],
   "regra": "Agendar revisões de forma adaptativa após evidências de aprendizagem; aproximar após erro e ampliar após recuperação autônoma."

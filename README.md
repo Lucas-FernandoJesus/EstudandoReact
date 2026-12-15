@@ -71,6 +71,7 @@ Este histórico é cumulativo. Cada nova etapa ou checkpoint realizado será reg
 | 2026-12-09 | Desafio 04 concluído: cartão de perfil dinâmico | Preencheu textos com `textContent`, foto e link com `src` e `href`, gerou a lista com `for...of` + `createElement` + `appendChild` e mostrou o selo com `classList` + `if`. Trocou os dados do objeto, conferiu o cartão sem mexer no HTML e explicou a diferença entre o elemento selecionado e o texto dentro dele. |
 | 2026-12-15 | Desafio 05, requisito 1: formulário e cartão de visita | Montou o formulário com `<label for>` ligado a cada `id` e tipos `tel` e `email`, criou no cartão um elemento para cada campo e fez o nome aparecer no cartão a cada tecla com o evento `input` e `evento.target.value`. |
 | 2026-12-15 | Desafio 05, requisitos 2 e 3: cartão ao vivo com texto de exemplo | Fez os quatro campos atualizarem o cartão a cada tecla e voltarem ao texto de exemplo quando vazios, com `if/else` comparando `evento.target.value === ""`; aplicou o padrão sozinho em profissão, telefone e e-mail. |
+| 2026-12-15 | Desafio 05, requisito 4: contador de caracteres | O contador do nome mostra `N/30 caracteres` a cada tecla com `length` e `+`, fica vermelho acima de 30 com `classList.add` e volta com `classList.remove`; o elemento é selecionado por um `id` próprio, e a classe fica para o CSS. |
 
 ### Metodologia de aprendizagem
 
