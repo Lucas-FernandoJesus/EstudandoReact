@@ -15,4 +15,6 @@ Cada conteúdo termina com um projeto-desafio que você desenvolve sozinho. O tu
 
 Os desafios 01 a 03 cobrem conteúdos que você já estudou, mas sem projeto. Faça-os se quiser reforçar a base ou ter mais itens no portfólio; eles não bloqueiam o avanço.
 
+O Desafio 05 tem [etapas opcionais](05-cartao-de-visita-ao-vivo.md#depois-do-desafio-do-exercício-ao-projeto-real) para virar uma ferramenta usada por um pequeno negócio e um projeto de portfólio.
+
 O código de cada desafio fica em `projetos/04-javascript/NN-nome/`.
