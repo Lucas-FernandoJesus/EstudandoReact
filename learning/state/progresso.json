@@ -25,7 +25,7 @@
       { "id": "02-conversor-de-unidades", "status": "opcional" },
       { "id": "03-boletim-da-turma", "status": "opcional" },
       { "id": "04-cartao-de-perfil", "status": "concluido", "concluidoEm": "2026-12-09", "requisitosConcluidos": [1, 2, 3, 4, 5, 6, 7] },
-      { "id": "05-cartao-de-visita-ao-vivo", "status": "nao_iniciado", "requisitosConcluidos": [] },
+      { "id": "05-cartao-de-visita-ao-vivo", "status": "em_andamento", "requisitosConcluidos": [1, 2, 3] },
       { "id": "06-bloco-de-notas", "status": "planejado" },
       { "id": "07-buscador-de-cep", "status": "planejado" },
       { "id": "08-projeto-final-gerenciador-de-tarefas", "status": "planejado" }
@@ -95,7 +95,7 @@
     {
       "id": "usar-objeto-de-evento-dom",
       "dominio": 2,
-      "evidencia": "Em 2026-07-24, reconheceu com orientação que o navegador fornece o objeto de evento à callback, que o parâmetro recebe esse objeto, que type descreve o evento e que target aponta para o elemento que o originou. Reconstruiu o código integrado após pistas graduais, mas ainda confundiu repetidamente navegador, addEventListener, item do for...of, objeto de evento e target; ao final distinguiu corretamente objeto de evento de botão clicado."
+      "evidencia": "Em 2026-07-24, reconheceu com orientação que o navegador fornece o objeto de evento à callback, que o parâmetro recebe esse objeto, que type descreve o evento e que target aponta para o elemento que o originou. Reconstruiu o código integrado após pistas graduais, mas ainda confundiu repetidamente navegador, addEventListener, item do for...of, objeto de evento e target; ao final distinguiu corretamente objeto de evento de botão clicado. Em 2026-12-15, identificou sozinho que target é o próprio elemento e, com a analogia do porteiro, montou a cadeia evento → target → value; precisou de pista para dizer que o navegador cria o objeto de evento e que o parâmetro recebe esse objeto, e não o clique."
     },
     {
       "id": "avaliar-comparacoes-booleanas",
@@ -181,13 +181,23 @@
       "id": "distinguir-colecao-e-item-no-for-of",
       "dominio": 3,
       "evidencia": "Em 2026-07-22, na terceira variação e sem pistas, identificou o objeto completo `{ sala: \"Azul\", confirmada: true }` guardado por reserva e separou corretamente o valor `true` de reserva.confirmada."
+    },
+    {
+      "id": "registrar-evento-input-dom",
+      "dominio": 3,
+      "evidencia": "Em 2026-12-15, no Desafio 05, fez o campo nome atualizar o cartão a cada tecla com querySelector, uma função com evento.target.value e addEventListener('input', função) sem parênteses. Precisou de pistas graduais para separar o elemento que escuta do método, o elemento que mostra do texto digitado e value de textContent. Ao explicar o fluxo, descreveu o código como se todas as linhas rodassem a cada tecla. Ainda em 2026-12-15, aplicou sozinho e sem pistas o mesmo padrão (seleções, função com if/else para texto vazio e addEventListener) em profissão, telefone e e-mail. Ao revisar o momento de execução, identificou que as seleções rodam no carregamento e o miolo da função a cada tecla; precisou de ajuda para situar o addEventListener no carregamento."
+    },
+    {
+      "id": "usar-if-else-com-texto-vazio",
+      "dominio": 3,
+      "evidencia": "Em 2026-12-15, após pistas para comparar o texto (evento.target.value) e não o elemento, e para atribuir o texto de exemplo ao textContent, aplicou autonomamente if (valor === \"\") / else em três campos. Explicou por que uma comparação colocada no textContent exibe true."
     }
   ],
   "ultimaSessao": {
-    "data": "2026-12-09",
+    "data": "2026-12-15",
     "modulo": "04-javascript",
-    "foco": "Desafio 04 (cartão de perfil dinâmico), requisitos 2 a 7: objeto, textos, src/href, lista com laço, selo com classList e troca de dados. Desafio concluído.",
-    "resultado": "Concluiu os requisitos 2, 3, 4 e 5. Criou o objeto (chamado apresentacao), preencheu textos com textContent, identificou sozinho src e href e preencheu a lista com for...of + createElement + appendChild. Na lista precisou de pistas graduais: confundiu querySelector com createElement, esqueceu de guardar o retorno de createElement, inverteu caixa e item no appendChild e usou o array sem o caminho do objeto; corrigiu tudo e explicou o que roda dentro e fora do laço ao reorganizar o código. Removeu um require('react') que o autocompletar inseriu. Requisito 6: lembrou de display (sugeriu 'hide'; o valor é none), montou CSS com classe combinada sem espaço e if com classList.add; precisou de ajuste em document.querySelector, classe sem ponto no classList e em não deixar a classe extra fixa no HTML. Requisito 7: trocou os dados, explicou que o laço se adapta a qualquer quantidade de itens e que a variável guarda a tag enquanto textContent é o texto dentro dela.",
-    "proximaAtividade": "Iniciar o Desafio 05 (cartão de visita ao vivo, eventos): aula curta sobre addEventListener e o evento input, com exemplo análogo, e depois o requisito 1. Enunciado em learning/modules/04-javascript/desafios/05-cartao-de-visita-ao-vivo.md."
+    "foco": "Desafio 05 (cartão de visita ao vivo): aula curta sobre o evento input e requisitos 1, 2 e 3.",
+    "resultado": "Concluiu o requisito 1 (formulário com labels ligados, types tel/email e cartão com ids nome, profissao, telefone, email, iguais ao name dos inputs). Fez o campo nome atualizar o cartão a cada tecla. Precisou de pistas para: quem escuta vs. addEventListener, lado esquerdo/direito do = e value. Na explicação final, narrou o código de cima para baixo como se tudo rodasse a cada tecla e disse que a variável nome guarda o valor digitado. Na continuação, concluiu o requisito 3 no nome (texto de exemplo no HTML + if/else com evento.target.value === \"\"), após pistas para comparar o texto e não o elemento. Depois fez profissão, telefone e e-mail sozinho, concluindo os requisitos 2 e 3. Na revisão do momento de execução, acertou seleções (uma vez) e miolo da função (a cada tecla); faltou situar o addEventListener no carregamento. Pediu que todas as explicações usem um único exemplo: o prédio com o porteiro.",
+    "proximaAtividade": "Abrir com uma pergunta rápida: em que momento roda o addEventListener (contratar o porteiro)? Depois, requisito 4 do Desafio 05: contador '12/30 caracteres' no campo nome, vermelho ao passar de 30 (length + classList/style). Explicar usando apenas a analogia do prédio/porteiro."
   }
 }

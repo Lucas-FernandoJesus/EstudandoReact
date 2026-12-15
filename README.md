@@ -69,6 +69,8 @@ Este histórico é cumulativo. Cada nova etapa ou checkpoint realizado será reg
 | 2026-07-24 | Primeiro evento de clique no DOM | Selecionou os elementos, criou uma função que altera o texto, registrou sua referência com `addEventListener()` e previu o efeito de chamar a função durante o registro. |
 | 2026-12-06 | Desafio 04, requisito 1: estrutura do cartão de perfil | Montou o cartão em HTML/CSS com classes para cada campo dinâmico, esvaziou textos, `src`, `href` e a lista, e explicou que o HTML vazio comprova que o JavaScript preenche o cartão. |
 | 2026-12-09 | Desafio 04 concluído: cartão de perfil dinâmico | Preencheu textos com `textContent`, foto e link com `src` e `href`, gerou a lista com `for...of` + `createElement` + `appendChild` e mostrou o selo com `classList` + `if`. Trocou os dados do objeto, conferiu o cartão sem mexer no HTML e explicou a diferença entre o elemento selecionado e o texto dentro dele. |
+| 2026-12-15 | Desafio 05, requisito 1: formulário e cartão de visita | Montou o formulário com `<label for>` ligado a cada `id` e tipos `tel` e `email`, criou no cartão um elemento para cada campo e fez o nome aparecer no cartão a cada tecla com o evento `input` e `evento.target.value`. |
+| 2026-12-15 | Desafio 05, requisitos 2 e 3: cartão ao vivo com texto de exemplo | Fez os quatro campos atualizarem o cartão a cada tecla e voltarem ao texto de exemplo quando vazios, com `if/else` comparando `evento.target.value === ""`; aplicou o padrão sozinho em profissão, telefone e e-mail. |
 
 ### Metodologia de aprendizagem
 

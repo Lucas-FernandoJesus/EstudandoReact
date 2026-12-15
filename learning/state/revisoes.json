@@ -70,7 +70,7 @@
       "habilidade": "usar-objeto-de-evento-dom",
       "agendamento": "proxima_sessao",
       "status": "pendente",
-      "motivo": "Concluiu a distinção entre objeto de evento e target somente após pistas extensas e repetiu confusões entre type, target, callback, item da coleção e navegador.",
+      "motivo": "Concluiu a distinção entre objeto de evento e target somente após pistas extensas e repetiu confusões entre type, target, callback, item da coleção e navegador. Em 2026-12-15, recuperou target sem pistas e a cadeia evento → target → value com pistas leves; ainda atribuiu a criação do evento ao clique, e não ao navegador.",
       "atividade": "Recuperar sem consulta: quem cria e fornece o evento, o que o parâmetro recebe, o significado de type e target e a diferença entre target e target.value."
     },
     {
@@ -120,6 +120,14 @@
       "status": "concluida",
       "motivo": "Para um novo array, previu autonomamente soma, quantidade e média e explicou a divisão antes de executar.",
       "atividade": "Nenhuma revisão imediata; retomar média em aplicação natural com dados reais."
+    },
+    {
+      "id": "revisao-proxima-sessao-momento-de-execucao-evento",
+      "habilidade": "registrar-evento-input-dom",
+      "agendamento": "proxima_sessao",
+      "status": "pendente",
+      "motivo": "Em 2026-12-15, ao explicar o fluxo do campo nome, narrou todas as linhas como se rodassem a cada tecla e disse que a variável nome guarda o texto digitado. Ainda em 2026-12-15, acertou seleções (carregamento) e miolo da função (a cada tecla), mas incluiu o addEventListener entre o que roda a cada tecla.",
+      "atividade": "Na próxima sessão, perguntar em que momento roda o addEventListener (contratar o porteiro) e pedir que marque, num bloco novo do próprio código, o que roda uma vez e o que roda a cada tecla."
     }
   ],
   "historico": [
@@ -402,6 +410,22 @@
       "resultado": "aplicacao_guiada",
       "dominioAtribuido": 2,
       "evidencia": "Após pistas graduais, reconstruiu uma integração com querySelectorAll, for...of, callback e target e distinguiu ao final que o parâmetro recebe o objeto de evento e target aponta para o elemento clicado; ainda confundiu repetidamente os papéis durante a explicação."
+    },
+    {
+      "data": "2026-12-15",
+      "tipo": "checkpoint",
+      "habilidade": "registrar-evento-input-dom",
+      "resultado": "aplicacao_guiada",
+      "dominioAtribuido": 2,
+      "evidencia": "Fez o campo nome atualizar o cartão com evento input após pistas graduais; explicação do fluxo ainda mistura carregamento da página com execução da função."
+    },
+    {
+      "data": "2026-12-15",
+      "tipo": "checkpoint",
+      "habilidade": "registrar-evento-input-dom",
+      "resultado": "acerto_autonomo_apos_pistas",
+      "dominioAtribuido": 3,
+      "evidencia": "Depois do campo nome guiado, aplicou sozinho o padrão completo (seleções, if/else com texto vazio, addEventListener) em três campos novos, testando um por um."
     }
   ],
   "regra": "Agendar revisões de forma adaptativa após evidências de aprendizagem; aproximar após erro e ampliar após recuperação autônoma."
