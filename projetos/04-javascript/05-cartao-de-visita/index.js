@@ -51,3 +51,15 @@ function atualizaEmail(evento) {
   }
 }
 emailFormulario.addEventListener("input", atualizaEmail);
+
+const percoreCores = document.querySelectorAll(".botao-cores");
+const guardaCor = ["green", "yellow", "red"];
+const pintaCartao = document.querySelector(".informacoes");
+function identificaPosicao(evento) {
+  const acessaCor = evento.target.dataset.posicaoCor;
+  pintaCartao.style.backgroundColor = guardaCor[acessaCor];
+}
+
+for (const percore of percoreCores) {
+  percore.addEventListener("click", identificaPosicao);
+}

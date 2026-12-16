@@ -52,9 +52,9 @@
     {
       "id": "revisao-espacada-evento-clique-dom",
       "habilidade": "registrar-evento-de-clique-dom",
-      "agendamento": "a_partir_de_2026-07-31",
-      "status": "pendente",
-      "motivo": "Após uma introdução guiada, integrou autonomamente seleção, callback e addEventListener e previu o efeito de executar a função durante o registro; falta verificar retenção espaçada.",
+      "agendamento": "concluida_em_2026-12-16",
+      "status": "concluida",
+      "motivo": "Após uma introdução guiada, integrou autonomamente seleção, callback e addEventListener e previu o efeito de executar a função durante o registro; falta verificar retenção espaçada. Em 2026-12-16, registrou click em três botões com laço e uma única callback; as pistas foram sobre o nome do evento e o type do botão, não sobre a estrutura do registro.",
       "atividade": "Em outro HTML, registrar sem estrutura pronta uma callback de click que altere um elemento diferente do botão."
     },
     {
@@ -132,10 +132,26 @@
     {
       "id": "revisao-contextual-elemento-vs-valor",
       "habilidade": "alternar-classe-com-add-remove",
-      "agendamento": "no_requisito_5_do_desafio_05",
+      "agendamento": "na_conclusao_do_requisito_5_do_desafio_05",
       "status": "pendente",
-      "motivo": "Em 2026-12-15, trocou elemento e valor em textContent (escreveu no número contado) e passou um id ao classList.",
+      "motivo": "Em 2026-12-15, trocou elemento e valor em textContent (escreveu no número contado) e passou um id ao classList. Em 2026-12-16, usou o nome da classe (informacoes) no lugar da variável do elemento e copiou evento.target.value de um exemplo onde o valor vinha da lista.",
       "atividade": "Antes de codar os botões de cor, pedir que diga qual variável é o elemento (onde se age) e qual é o valor (o que se coloca), e o que vai no querySelector e o que vai no classList."
+    },
+    {
+      "id": "revisao-proxima-sessao-dataset-e-nomes",
+      "habilidade": "ler-data-atributo-com-dataset",
+      "agendamento": "proxima_sessao",
+      "status": "pendente",
+      "motivo": "Em 2026-12-16, precisou de pistas para hífen → camelCase no dataset e deu o mesmo nome ao array e à posição dentro da função.",
+      "atividade": "Sem consulta: dizer como data-numero-andar é lido no JS e explicar por que duas variáveis com o mesmo nome (uma fora e outra dentro da função) causam erro."
+    },
+    {
+      "id": "revisao-proxima-sessao-dois-momentos-laco",
+      "habilidade": "registrar-evento-de-clique-dom",
+      "agendamento": "proxima_sessao",
+      "status": "pendente",
+      "motivo": "Em 2026-12-16, classificou as linhas corretamente quando perguntado, mas na explicação livre disse que o for repete o click.",
+      "atividade": "Explicar com as próprias palavras o caminho de um clique no botão Amarelo, separando o que aconteceu no carregamento (laço cola os avisos) do que acontece no clique."
     }
   ],
   "historico": [

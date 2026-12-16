@@ -3,32 +3,129 @@
   "moduloAtual": "04-javascript",
   "statusGeral": "em_andamento",
   "modulos": [
-    { "id": "00-ambientacao", "status": "em_revisao_contextual", "dominio": 2 },
-    { "id": "01-fundamentos-web", "status": "adiado_por_foco_em_javascript", "dominio": null },
-    { "id": "02-html", "status": "adiado_por_foco_em_javascript", "dominio": null },
-    { "id": "03-css", "status": "adiado_por_foco_em_javascript", "dominio": null },
-    { "id": "04-javascript", "status": "em_andamento", "dominio": 2 },
-    { "id": "05-git-praticas", "status": "planejado", "dominio": null },
-    { "id": "06-typescript", "status": "planejado", "dominio": null },
-    { "id": "07-react", "status": "planejado", "dominio": null },
-    { "id": "08-tailwind", "status": "planejado", "dominio": null },
-    { "id": "09-node-apis", "status": "planejado", "dominio": null },
-    { "id": "10-dados-bancos", "status": "planejado", "dominio": null },
-    { "id": "11-seguranca-qualidade", "status": "planejado", "dominio": null },
-    { "id": "12-fullstack-entrega", "status": "planejado", "dominio": null }
+    {
+      "id": "00-ambientacao",
+      "status": "em_revisao_contextual",
+      "dominio": 2
+    },
+    {
+      "id": "01-fundamentos-web",
+      "status": "adiado_por_foco_em_javascript",
+      "dominio": null
+    },
+    {
+      "id": "02-html",
+      "status": "adiado_por_foco_em_javascript",
+      "dominio": null
+    },
+    {
+      "id": "03-css",
+      "status": "adiado_por_foco_em_javascript",
+      "dominio": null
+    },
+    {
+      "id": "04-javascript",
+      "status": "em_andamento",
+      "dominio": 2
+    },
+    {
+      "id": "05-git-praticas",
+      "status": "planejado",
+      "dominio": null
+    },
+    {
+      "id": "06-typescript",
+      "status": "planejado",
+      "dominio": null
+    },
+    {
+      "id": "07-react",
+      "status": "planejado",
+      "dominio": null
+    },
+    {
+      "id": "08-tailwind",
+      "status": "planejado",
+      "dominio": null
+    },
+    {
+      "id": "09-node-apis",
+      "status": "planejado",
+      "dominio": null
+    },
+    {
+      "id": "10-dados-bancos",
+      "status": "planejado",
+      "dominio": null
+    },
+    {
+      "id": "11-seguranca-qualidade",
+      "status": "planejado",
+      "dominio": null
+    },
+    {
+      "id": "12-fullstack-entrega",
+      "status": "planejado",
+      "dominio": null
+    }
   ],
   "desafios": {
     "indice": "learning/modules/04-javascript/desafios/README.md",
     "atual": "05-cartao-de-visita-ao-vivo",
     "itens": [
-      { "id": "01-calculadora-de-ingresso", "status": "opcional" },
-      { "id": "02-conversor-de-unidades", "status": "opcional" },
-      { "id": "03-boletim-da-turma", "status": "opcional" },
-      { "id": "04-cartao-de-perfil", "status": "concluido", "concluidoEm": "2026-12-09", "requisitosConcluidos": [1, 2, 3, 4, 5, 6, 7] },
-      { "id": "05-cartao-de-visita-ao-vivo", "status": "em_andamento", "requisitosConcluidos": [1, 2, 3, 4] },
-      { "id": "06-bloco-de-notas", "status": "planejado" },
-      { "id": "07-buscador-de-cep", "status": "planejado" },
-      { "id": "08-projeto-final-gerenciador-de-tarefas", "status": "planejado" }
+      {
+        "id": "01-calculadora-de-ingresso",
+        "status": "opcional"
+      },
+      {
+        "id": "02-conversor-de-unidades",
+        "status": "opcional"
+      },
+      {
+        "id": "03-boletim-da-turma",
+        "status": "opcional"
+      },
+      {
+        "id": "04-cartao-de-perfil",
+        "status": "concluido",
+        "concluidoEm": "2026-12-09",
+        "requisitosConcluidos": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "id": "05-cartao-de-visita-ao-vivo",
+        "status": "em_andamento",
+        "requisitosConcluidos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "requisitoEmAndamento": {
+          "numero": 5,
+          "feito": "botões de cor mudam o fundo do cartão",
+          "falta": "destacar o botão escolhido"
+        }
+      },
+      {
+        "id": "06-bloco-de-notas",
+        "status": "planejado"
+      },
+      {
+        "id": "07-buscador-de-cep",
+        "status": "planejado"
+      },
+      {
+        "id": "08-projeto-final-gerenciador-de-tarefas",
+        "status": "planejado"
+      }
     ]
   },
   "habilidadesObservadas": [
@@ -90,12 +187,12 @@
     {
       "id": "registrar-evento-de-clique-dom",
       "dominio": 3,
-      "evidencia": "Em 2026-07-24, após distinguir com orientação o elemento ouvinte do método addEventListener e referência de função de chamada, selecionou autonomamente botão e parágrafo, criou uma função que altera textContent, registrou-a como callback de click sem parênteses e previu que usar parênteses executaria a função no carregamento."
+      "evidencia": "Em 2026-07-24, após distinguir com orientação o elemento ouvinte do método addEventListener e referência de função de chamada, selecionou autonomamente botão e parágrafo, criou uma função que altera textContent, registrou-a como callback de click sem parênteses e previu que usar parênteses executaria a função no carregamento. Em 2026-12-16, no Desafio 05, distinguiu sozinho click de input pelo momento em que disparam; registrou a mesma callback em três botões com querySelectorAll + for...of, após pistas para o nome do evento (\"click\", não onClick nem \"button\"), para type=\"button\" e para manter a função fora do laço."
     },
     {
       "id": "usar-objeto-de-evento-dom",
       "dominio": 2,
-      "evidencia": "Em 2026-07-24, reconheceu com orientação que o navegador fornece o objeto de evento à callback, que o parâmetro recebe esse objeto, que type descreve o evento e que target aponta para o elemento que o originou. Reconstruiu o código integrado após pistas graduais, mas ainda confundiu repetidamente navegador, addEventListener, item do for...of, objeto de evento e target; ao final distinguiu corretamente objeto de evento de botão clicado. Em 2026-12-15, identificou sozinho que target é o próprio elemento e, com a analogia do porteiro, montou a cadeia evento → target → value; precisou de pista para dizer que o navegador cria o objeto de evento e que o parâmetro recebe esse objeto, e não o clique."
+      "evidencia": "Em 2026-07-24, reconheceu com orientação que o navegador fornece o objeto de evento à callback, que o parâmetro recebe esse objeto, que type descreve o evento e que target aponta para o elemento que o originou. Reconstruiu o código integrado após pistas graduais, mas ainda confundiu repetidamente navegador, addEventListener, item do for...of, objeto de evento e target; ao final distinguiu corretamente objeto de evento de botão clicado. Em 2026-12-15, identificou sozinho que target é o próprio elemento e, com a analogia do porteiro, montou a cadeia evento → target → value; precisou de pista para dizer que o navegador cria o objeto de evento e que o parâmetro recebe esse objeto, e não o clique. Em 2026-12-16, usou evento.target.dataset para ler uma informação guardada no botão clicado; precisou de pista para a conversão de data-posicao-cor em dataset.posicaoCor."
     },
     {
       "id": "avaliar-comparacoes-booleanas",
@@ -196,13 +293,23 @@
       "id": "alternar-classe-com-add-remove",
       "dominio": 2,
       "evidencia": "Em 2026-12-15, no requisito 4 do Desafio 05, fez o contador ficar vermelho acima de 30 com classList.add e voltar com classList.remove, usando CSS com duas classes grudadas. Precisou de pistas para usar remove em vez de add no else, para não passar o id ao classList e para separar elemento (textContent) de valor (length)."
+    },
+    {
+      "id": "ler-data-atributo-com-dataset",
+      "dominio": 2,
+      "evidencia": "Em 2026-12-16, criou data-posicao-cor nos botões e leu com evento.target.dataset.posicaoCor para escolher um item do array. Precisou de pistas para a regra hífen → camelCase e para não confundir o nome do atributo com o nome do array."
+    },
+    {
+      "id": "alterar-estilo-com-style",
+      "dominio": 2,
+      "evidencia": "Em 2026-12-16, pintou o fundo do cartão com elemento.style.backgroundColor = cores[posicao]. Precisou de pistas para tratar style.x como propriedade (atribuição com =), para usar backgroundColor em vez de color e para usar a variável do elemento e não o nome da classe."
     }
   ],
   "ultimaSessao": {
-    "data": "2026-12-15",
+    "data": "2026-12-16",
     "modulo": "04-javascript",
-    "foco": "Desafio 05 (cartão de visita ao vivo): aula curta sobre o evento input e requisitos 1 a 4.",
-    "resultado": "Concluiu o requisito 1 (formulário com labels ligados, types tel/email e cartão com ids nome, profissao, telefone, email, iguais ao name dos inputs). Fez o campo nome atualizar o cartão a cada tecla. Precisou de pistas para: quem escuta vs. addEventListener, lado esquerdo/direito do = e value. Na explicação final, narrou o código de cima para baixo como se tudo rodasse a cada tecla e disse que a variável nome guarda o valor digitado. Na continuação, concluiu o requisito 3 no nome (texto de exemplo no HTML + if/else com evento.target.value === \"\"), após pistas para comparar o texto e não o elemento. Depois fez profissão, telefone e e-mail sozinho, concluindo os requisitos 2 e 3. Na revisão do momento de execução, acertou seleções (uma vez) e miolo da função (a cada tecla); faltou situar o addEventListener no carregamento. Pediu que todas as explicações usem um único exemplo: o prédio com o porteiro. Depois, respondeu sem pistas que o addEventListener roda no carregamento e concluiu o requisito 4 (contador N/30 com length, + e add/remove de classe, selecionado por id próprio). Precisou de pistas em: length como propriedade (tentou length.toString(...) e [valor].length), escrever no elemento e não no número, remove no else e id no querySelector e não no classList. Renomeou corNome por iniciativa própria.",
-    "proximaAtividade": "Requisito 5 do Desafio 05: três botões de cor mudam o fundo do cartão e o botão escolhido fica destacado (cores num array ou objeto no JS; type=\"button\" dentro do form). Explicar só com a analogia do prédio/porteiro."
+    "foco": "Desafio 05: requisito 5 (botões de cor mudam o fundo do cartão).",
+    "resultado": "Identificou sozinho que os botões usam outro evento (click), por acontecer só ao clicar. Criou três botões type=\"button\" com classe comum e data-posicao-cor (0, 1, 2), um array de cores e uma única função que lê evento.target.dataset.posicaoCor, busca a cor no array e pinta o fundo com style.backgroundColor. Propôs por iniciativa própria um laço para não repetir código e registrou a mesma função nos três botões com querySelectorAll + for...of, deixando a função fora do laço. Classificou sem pistas, em 4 de 4 linhas, o que roda no carregamento e o que roda a cada clique. Precisou de pistas para: nome do evento no addEventListener (escreveu onClick e \"button\"), type submit recarregando a página, conversão de data-com-hifen para camelCase no dataset, duas variáveis com o mesmo nome (sombreamento), função dentro do laço, style como propriedade (não função) e usar a variável do elemento em vez do nome da classe. Na explicação livre, ainda narrou o for como se rodasse a cada clique. A parte de destacar o botão escolhido ficou para a próxima sessão.",
+    "proximaAtividade": "Concluir o requisito 5 do Desafio 05: destacar o botão escolhido (classe no botão clicado com classList.add e remoção dos outros com um laço). Antes, revisão rápida de elemento vs. valor. Explicar só com a analogia do prédio/porteiro."
   }
 }
