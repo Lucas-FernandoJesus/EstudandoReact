@@ -104,13 +104,13 @@
         "requisitosConcluidos": [
           2,
           3,
-          4
+          4,
+          5,
+          6
         ],
         "falta": {
           "1": "colocar o cartão ao lado do formulário (CSS)",
-          "5": "destaque do botão já escrito no código; conferir no navegador e pedir a explicação",
-          "6": "o botão Limpar apaga só o nome",
-          "7": "trocar as funções repetidas por uma só"
+          "7": "em andamento: já monta \"#\" + evento.target.name em atualizaTelefone (teste); falta achar o elemento, o texto de exemplo de cada campo e registrar a função única nos quatro campos"
         }
       },
       {
@@ -197,7 +197,7 @@
     {
       "id": "usar-objeto-de-evento-dom",
       "dominio": 2,
-      "nota": "Monta evento → target → value; praticar quem cria o evento e o que o parâmetro recebe."
+      "nota": "Acertou sozinho o target no clique do Amarelo e no campo Telefone. Praticar target (elemento), name (qual campo) e value (texto digitado)."
     },
     {
       "id": "avaliar-comparacoes-booleanas",
@@ -294,10 +294,10 @@
     }
   ],
   "ultimaSessao": {
-    "data": "2026-12-16",
+    "data": "2026-12-18",
     "modulo": "04-javascript",
-    "foco": "Desafio 05: botões de cor.",
-    "resultado": "Os três botões mudam a cor do cartão com uma única função, registrada por um laço. Depois da sessão, o código já ganhou o destaque do botão e o início do botão Limpar.",
-    "proximaAtividade": "Conferir o destaque do botão no navegador e continuar o requisito 6 (Limpar) do desafio 05. Explicar só com a analogia do prédio/porteiro."
+    "foco": "Desafio 05: requisitos 5 e 6 concluídos; início do 7.",
+    "resultado": "Destaque do botão de cor conferido no navegador. Com pistas, ligou o Limpar ao botão certo, juntou tudo em uma função e trocou length solto por texto fixo. Estendeu sozinho o Limpar aos quatro campos. No requisito 7, identificou o que muda entre as funções (elemento e texto de exemplo) e, com pistas, montou o endereço do elemento a partir do name.",
+    "proximaAtividade": "Requisito 7 do desafio 05: em atualizaTelefone, usar o endereço montado em um querySelector, guardar em elementoCartao e conferir no Console. Depois, usar esse elemento no if/else. Lembrar de apagar o console.log de teste. Por fim, requisito 1 (CSS)."
   }
 }

@@ -7,14 +7,14 @@
       "habilidade": "usar-objeto-de-evento-dom",
       "quando": "proxima_sessao",
       "status": "pendente",
-      "atividade": "Contar o caminho de um clique: quem cria o evento, o que o parâmetro recebe, o que é target e o que roda no carregamento ou no clique."
+      "atividade": "Contar o caminho de um clique: quem cria o evento, o que o parâmetro recebe, o que é target e o que roda no carregamento ou no clique. Incluir: quem é o target no campo, no botão de cor e no Limpar."
     },
     {
       "id": "elemento-e-valor",
       "habilidade": "alternar-classe-com-add-remove",
-      "quando": "requisito_6_do_desafio_05",
+      "quando": "requisito_7_do_desafio_05",
       "status": "pendente",
-      "atividade": "Em uma linha do próprio código, dizer qual é o elemento e qual é o valor."
+      "atividade": "Diante de um campo, dizer o que é evento.target, evento.target.name e evento.target.value."
     },
     {
       "id": "parametro-e-argumento",

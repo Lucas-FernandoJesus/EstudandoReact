@@ -38,6 +38,8 @@ function atualizaTelefone(evento) {
   } else {
     telefone.textContent = evento.target.value;
   }
+  const mostraTelefone = "#" + evento.target.name;
+  console.log(mostraTelefone);
 }
 telefoneFormulario.addEventListener("input", atualizaTelefone);
 
@@ -51,7 +53,6 @@ function atualizaEmail(evento) {
   }
 }
 emailFormulario.addEventListener("input", atualizaEmail);
-
 const percoreCores = document.querySelectorAll(".botao-cores");
 const guardaCor = ["green", "yellow", "red"];
 const pintaCartao = document.querySelector(".informacoes");
@@ -64,14 +65,21 @@ function identificaPosicao(evento) {
   pintaCartao.style.backgroundColor = guardaCor[acessaCor];
   evento.target.classList.add("destaque");
 }
-
 for (const percore of percoreCores) {
   percore.addEventListener("click", identificaPosicao);
 }
 
-const limpaCampo = document.querySelector("#limpa-campo");
-function limpador() {
+const limpaCartao = document.querySelector("#limpa-campo");
+function limpaCartaoInfo() {
   nomeFormulario.value = "";
+  nome.textContent = "Seu nome aqui";
+  profissaoFormulario.value = "";
+  profissao.textContent = "Sua profissão aqui";
+  telefoneFormulario.value = "";
+  telefone.textContent = "Seu telefone aqui";
+  emailFormulario.value = "";
+  email.textContent = "Seu e-mail aqui";
+  nomeTotalCaracteres.textContent = "0/30 caracteres";
+  nomeTotalCaracteres.classList.remove("caracteres-vermelho");
 }
-
-limpaCampo.addEventListener("click", limpador);
+limpaCartao.addEventListener("click", limpaCartaoInfo);
