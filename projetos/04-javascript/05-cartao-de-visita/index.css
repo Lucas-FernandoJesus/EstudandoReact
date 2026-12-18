@@ -1,3 +1,7 @@
 .total-caracteres.caracteres-vermelho {
   color: red;
 }
+
+.destaque {
+  border: 4px solid black;
+}

@@ -55,11 +55,23 @@ emailFormulario.addEventListener("input", atualizaEmail);
 const percoreCores = document.querySelectorAll(".botao-cores");
 const guardaCor = ["green", "yellow", "red"];
 const pintaCartao = document.querySelector(".informacoes");
+
 function identificaPosicao(evento) {
+  for (const pintaBorda of percoreCores) {
+    pintaBorda.classList.remove("destaque");
+  }
   const acessaCor = evento.target.dataset.posicaoCor;
   pintaCartao.style.backgroundColor = guardaCor[acessaCor];
+  evento.target.classList.add("destaque");
 }
 
 for (const percore of percoreCores) {
   percore.addEventListener("click", identificaPosicao);
 }
+
+const limpaCampo = document.querySelector("#limpa-campo");
+function limpador() {
+  nomeFormulario.value = "";
+}
+
+limpaCampo.addEventListener("click", limpador);
