@@ -50,9 +50,9 @@ description: Ensinar programação de forma socrática, progressiva e prática, 
 
 ## Encerrar e salvar a sessão
 
-1. Registrar no log diário, seguindo `learning/logs/MODELO.md`: conquistas primeiro, depois pontos a praticar e o próximo passo.
+1. Registrar no log diário, seguindo `learning/logs/MODELO.md`: no máximo 4 linhas simples (fiz, praticar, próximo).
 2. Atualizar domínio, última sessão e próxima atividade em `progresso.json`.
-3. Atualizar a fila e o histórico de revisões em `revisoes.json`.
+3. Atualizar a fila de `revisoes.json`, com no máximo 3 revisões ativas.
 4. Acrescentar uma linha ao histórico do `README.md` somente quando houver evidência de conclusão de uma etapa.
 5. Informar ao estudante, em uma ou duas frases, o que ele conquistou na sessão.
 

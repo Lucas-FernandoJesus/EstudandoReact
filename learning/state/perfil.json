@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "trilha_em_andamento",
   "idioma": "pt-BR",
-  "objetivoGeral": "Compreender JavaScript para avançar para React e criar projetos visando uma vaga como programador ou atuação como freelancer.",
+  "objetivoGeral": "Tornar-se desenvolvedor full-stack e atuar como freelancer, criando e entregando sistemas completos (tela, servidor e banco de dados).",
   "experienciaAnterior": "Já criou uma landing page estática com HTML e CSS, usando Flexbox, responsividade, imagens, links e listas; trabalha com lógica SQL e CASE; iniciou fundamentos de JavaScript em 2026-07-20; não declarou experiência prática com Tailwind.",
   "tempoDisponivel": "Meta de 20 a 30 minutos por sessão, 4 a 5 vezes por semana, no período da noite. Sessões curtas e frequentes são preferíveis a sessões longas: o estudante desanima com cargas grandes.",
   "preferencias": {
@@ -25,7 +25,9 @@
     "sessoesCurtas": true,
     "projetoVisivelPorModulo": true,
     "logsComConquistasPrimeiro": true,
-    "semRevisoesIsoladasDeFerramentas": true
+    "semRevisoesIsoladasDeFerramentas": true,
+    "acompanhamentoPorPistas": true,
+    "registrosCurtosEmLinguagemSimples": true
   },
   "restricoes": {
     "exigirAutorizacaoParaAlterarCodigoDeExercicio": true,

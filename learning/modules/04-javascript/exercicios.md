@@ -1,42 +1,31 @@
-# Exercícios do módulo 04 — JavaScript
+# Exercício de leitura: a função `pagar`
 
-## Retomada autossuficiente
-
-**Situação:** concluída em 2026-07-22. O código abaixo já está na versão corrigida pelo estudante; use-o para praticar a leitura.
-
-Esta atividade é uma reconstrução equivalente criada após uma auditoria de integridade. Ela preserva a dificuldade registrada, mas não é apresentada como transcrição da tentativa original do estudante.
-
-Analise o código sem executar inicialmente:
+Feito em 22/07/2026. Bom para revisar antes do [desafio 03](desafios/03-boletim-da-turma.md). Leia o código **sem executar**.
 
 ```javascript
 const pedidos = [
-    { valor: 40, pago: true },
-    { valor: 60, pago: true },
-    { valor: 25, pago: false }
+  { valor: 40, pago: true },
+  { valor: 60, pago: true },
+  { valor: 25, pago: false },
 ];
 
-function pagar(pedidos) {
-    let total = 0;
+function pagar(lista) {
+  let total = 0;
 
-    for (const pedido of pedidos) {
-        if (pedido.pago) {
-            total += pedido.valor;
-        }
+  for (const pedido of lista) {
+    if (pedido.pago) {
+      total += pedido.valor;
     }
+  }
 
-    return total;
+  return total;
 }
 
 const valorPago = pagar(pedidos);
 console.log(valorPago);
 ```
 
-### Perguntas
-
-1. Na primeira repetição, qual objeto completo está guardado em `pedido`?
-2. As duas consultas de propriedade dentro do laço estão sendo feitas no conjunto inteiro ou no item atual?
-3. O que aconteceria se as duas consultas usassem `pedidos` no lugar de `pedido`?
-4. Antes de executar, preveja o valor retornado. A meta registrada para esta variação é `100`.
-5. Explique separadamente qual é o parâmetro, qual é o argumento, qual valor volta pelo `return` e qual variável recebe esse retorno.
-
-Não há gabarito neste arquivo. Registrar a tentativa e a explicação antes de aplicar qualquer pista.
+1. Na primeira repetição, o que está guardado em `pedido`?
+2. Por que o código usa `pedido.pago`, e não `lista.pago`?
+3. Que valor a função devolve? Só depois de responder, execute para conferir.
+4. Aponte no código: o parâmetro, o argumento, o retorno e a variável que recebe o retorno.

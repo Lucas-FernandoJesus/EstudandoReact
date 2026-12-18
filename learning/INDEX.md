@@ -1,6 +1,6 @@
 # Índice de aprendizagem
 
-Este arquivo é um mapa de navegação. Ele não replica o módulo atual nem a próxima atividade; essas informações ficam em `state/`.
+**Quer saber o que estudar? Abra o [roadmap](roadmap.md).** Este arquivo só mostra onde cada coisa fica.
 
 ## Retomar uma sessão
 
@@ -16,7 +16,7 @@ Para estudar basta um editor (VS Code), um navegador e, quando o módulo pedir, 
 | --- | --- |
 | Objetivo, preferências e ambiente | [`state/perfil.json`](state/perfil.json) |
 | Módulo, domínio e próxima atividade | [`state/progresso.json`](state/progresso.json) |
-| Revisões pendentes e histórico de revisão | [`state/revisoes.json`](state/revisoes.json) |
+| Revisões pendentes | [`state/revisoes.json`](state/revisoes.json) |
 | Registro de cada sessão | [`logs/`](logs/) (formato em [`logs/MODELO.md`](logs/MODELO.md)) |
-| Ordem curricular e critérios de avanço | [`roadmap.md`](roadmap.md) |
+| **O caminho completo, etapa por etapa** | [`roadmap.md`](roadmap.md) |
 | Conteúdos, exercícios e projetos-desafio de cada módulo | [`modules/`](modules/) (modelo em [`MODELO-DESAFIO.md`](modules/MODELO-DESAFIO.md)) |

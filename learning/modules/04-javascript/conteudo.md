@@ -1,33 +1,24 @@
-# Módulo 04 — JavaScript
+# JavaScript: material de consulta
 
-## Objetivo atual
+Use esta página para lembrar como algo funciona. Todos os exemplos acontecem no mesmo prédio.
 
-Usar eventos do DOM com segurança: entender o objeto de evento (`type`, `target`, `target.value`) e aplicá-lo no [desafio 05 — editor de cartão de visita ao vivo](desafios/05-cartao-de-visita-ao-vivo.md).
-
-## Pré-requisitos observados
-
-- criar e percorrer arrays com `for...of`;
-- acessar propriedades de objetos;
-- criar uma função com parâmetros e `return`;
-- selecionar e alterar elementos da página.
-
-## Modelo mental: o prédio e o porteiro
+## Eventos: o prédio e o porteiro
 
 | No prédio | No JavaScript |
 | --- | --- |
-| Alguém toca a campainha | A ação da pessoa (`click`, `input`) |
+| Alguém aperta a campainha | A ação da pessoa (`click`, `input`) |
 | O porteiro | O navegador, que percebe a ação e cria o evento |
 | O papel com as anotações | O objeto de evento, recebido pelo parâmetro da função |
-| O tipo de toque anotado no papel | `evento.type` |
-| O apartamento que tocou | `evento.target` (o elemento) |
+| O tipo de chamada anotado no papel | `evento.type` |
+| A campainha que foi apertada | `evento.target` (o elemento em que a ação aconteceu) |
 | O morador chamado para atender | A função registrada |
 
 ```javascript
 const campainha = document.querySelector("#campainha");
 
 function atender(papel) {
-  console.log(papel.type);
-  console.log(papel.target);
+  console.log(papel.type); // "click"
+  console.log(papel.target); // a campainha apertada
 }
 
 campainha.addEventListener("click", atender);
@@ -38,15 +29,43 @@ campainha.addEventListener("click", atender);
 1. **Quando a página carrega, uma vez:** as seleções e o `addEventListener`. É a hora de combinar com o porteiro quem deve ser chamado.
 2. **A cada ação:** somente o que está dentro da função.
 
-Sem o primeiro momento, o segundo nunca acontece: se ninguém combinou nada com o porteiro, a campainha toca e ninguém atende. Por isso o registro fica fora da função que ele registra.
-
 ### Elemento e valor
 
-`papel.target` é o elemento: nele se muda texto, classe ou estilo. Já `papel.target.value` é só o texto digitado em um campo.
+- `papel.target` é o **elemento** em que a ação aconteceu.
+- `papel.target.value` é o **texto** digitado, quando esse elemento é um campo.
+- O elemento que você muda pode ser **outro**. A campainha é apertada no portão, mas a luz que acende fica na portaria.
 
-## Revisão: coleção e item no `for...of`
+```javascript
+const luz = document.querySelector("#luz-da-portaria");
 
-A coleção é o conjunto inteiro; a variável declarada no `for...of` representa um item por repetição.
+function avisarPortaria() {
+  luz.textContent = "Tem alguém no portão";
+}
+```
+
+## Funções que devolvem um resultado
+
+A função recebe dados, faz uma conta e devolve o resultado com `return`.
+
+```javascript
+function calcularTaxa(quantidadeDePessoas, valorPorPessoa) {
+  return quantidadeDePessoas * valorPorPessoa;
+}
+
+const taxaDoApartamento = calcularTaxa(3, 50);
+console.log(taxaDoApartamento); // 150
+```
+
+| Nome | Neste exemplo | O que é |
+| --- | --- | --- |
+| Parâmetro | `quantidadeDePessoas`, `valorPorPessoa` | O nome que espera o valor, na criação da função |
+| Argumento | `3`, `50` | O valor entregue, na hora da chamada |
+| Retorno | `150` | O que a função devolve |
+| Quem recebe | `taxaDoApartamento` | A variável que guarda o retorno |
+
+`return` **entrega** o valor para o código. `console.log` só **mostra** na tela.
+
+## Listas: coleção e item
 
 ```javascript
 for (const apartamento of predio) {
@@ -54,15 +73,27 @@ for (const apartamento of predio) {
 }
 ```
 
-`predio` continua sendo todos os apartamentos. `apartamento` é o objeto atual, e é nele que se consulta uma propriedade. Para praticar, veja os [exercícios](exercicios.md).
+`predio` é a lista inteira. `apartamento` é um item por vez, e é nele que se consulta uma propriedade.
 
-## Critério de avanço
+## Mudar a página
 
-O conteúdo de eventos estará firme quando o estudante conseguir, sem pista decisiva:
+| Quero | Uso | Exemplo no prédio |
+| --- | --- | --- |
+| Achar um elemento | `querySelector` | `document.querySelector("#portao")` |
+| Achar vários | `querySelectorAll` | `document.querySelectorAll(".janela")` |
+| Criar um elemento novo | `createElement` | `document.createElement("li")` |
+| Colocar um dentro do outro | `appendChild` | `mural.appendChild(recado)` |
+| Trocar o texto | `textContent` | `placa.textContent = "Portaria"` |
+| Pôr ou tirar uma classe | `classList` | `janela.classList.add("acesa")` |
+| Mudar um estilo | `style` | `porta.style.backgroundColor = "blue"` |
+| Ler uma informação guardada no HTML | `dataset` | `data-numero-andar` vira `dataset.numeroAndar` |
 
-1. dizer quem cria o evento e o que o parâmetro recebe;
-2. distinguir `type`, `target` e `target.value`;
-3. separar o que roda no carregamento do que roda a cada ação;
-4. concluir o desafio 05 e explicar o caminho completo.
+**Detalhes que costumam enganar**
 
-O estado e o agendamento das revisões ficam em `learning/state/`.
+- Em `querySelector`, `#` busca por `id` e `.` busca por classe. Em `classList`, o nome vai **sem** ponto.
+- `textContent` e `style` recebem valor com `=`. `classList.add` é uma ação e usa parênteses.
+- No JavaScript, estilos com hífen viram `camelCase`: `background-color` é `backgroundColor`.
+
+## O que ainda vem
+
+Arrow functions, `map`, `filter`, JSON, `localStorage`, `fetch` e módulos entram nesta página quando forem estudados.

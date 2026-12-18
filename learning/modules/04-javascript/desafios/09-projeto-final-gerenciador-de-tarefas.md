@@ -1,9 +1,9 @@
-# Desafio 08 — Projeto final do módulo: gerenciador de tarefas
+# Desafio 09 — Projeto final do módulo: gerenciador de tarefas
 
 **Conteúdo:** tudo o que foi estudado no módulo, mais módulos JavaScript (`import`/`export`).
 **Tamanho:** grande (5 a 8 sessões).
-**Pasta do código:** `projetos/04-javascript/08-gerenciador-de-tarefas/`
-**Situação:** fecha o módulo de JavaScript. Depois, ele será refeito em React no módulo 07.
+**Pasta do código:** `projetos/04-javascript/09-gerenciador-de-tarefas/`
+**Situação:** fecha o módulo de JavaScript. Depois, ele será refeito em React na etapa 3 do [roadmap](../../../roadmap.md).
 
 ## A história
 
@@ -26,6 +26,10 @@ Você vai construir o seu próprio organizador de estudos: as tarefas de JavaScr
 - As tarefas vivem num array de objetos; a tela é sempre desenhada a partir dele.
 - O código fica dividido em pelo menos 3 arquivos com `import`/`export` (por exemplo: dados e armazenamento, desenho da tela, eventos).
 - Sem bibliotecas nem frameworks.
+
+## Antes de começar
+
+Haverá uma aula curta sobre `import`/`export`. Arquivos divididos assim não funcionam abrindo o HTML com dois cliques: a página precisa de um servidor local, que vamos preparar juntos nessa aula.
 
 ## Desafios extras (opcionais)
 

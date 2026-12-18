@@ -3,7 +3,7 @@
 **Conteúdo:** eventos: `addEventListener`, `click`, `input`, objeto de evento (`type`, `target`, `target.value`).
 **Tamanho:** médio (2 a 4 sessões).
 **Pasta do código:** `projetos/04-javascript/05-cartao-de-visita/`
-**Situação:** conteúdo atual. É aqui que o estudo parou.
+**Situação:** conteúdo atual.
 
 ## A história
 
@@ -17,7 +17,7 @@ Um pequeno comércio quer criar cartões de visita digitais. A pessoa preenche u
 4. O campo de nome mostra um contador "12/30 caracteres". Ao passar de 30, o contador fica vermelho.
 5. Três botões de cor mudam a cor de fundo do cartão. O botão escolhido fica destacado.
 6. Um botão "Limpar" apaga o formulário e volta o cartão ao texto de exemplo.
-7. Use **uma única função** para atualizar o cartão, registrada em todos os campos. Ela descobre qual campo mudou pelo objeto de evento.
+7. **Refatoração:** depois que tudo funcionar, troque as funções repetidas dos campos por **uma única função**, registrada em todos eles. Ela descobre qual campo mudou pelo objeto de evento. Ter feito uma função por campo antes não foi erro: melhorar um código que já funciona faz parte do trabalho.
 
 ## Regras
 
@@ -36,13 +36,13 @@ Um pequeno comércio quer criar cartões de visita digitais. A pessoa preenche u
 ## Como saber que terminou
 
 - [ ] Os 7 requisitos funcionam.
-- [ ] A página está estilizada: formulário ao lado do cartão, campos, textos, foto e botões.
+- [ ] A página está estilizada: formulário ao lado do cartão, campos, textos e botões.
 - [ ] Código salvo na pasta do projeto.
 - [ ] Você consegue explicar o caminho completo: a pessoa digita → o navegador cria o evento → sua função recebe o evento → o cartão muda.
 
 ## Depois do desafio: do exercício ao projeto real
 
-Etapas opcionais. O desafio é concluído só com os 7 requisitos e o checklist acima; estas etapas não bloqueiam o Desafio 06. A ideia é transformar o exercício numa ferramenta que um pequeno negócio use de verdade.
+Etapas opcionais. O desafio é concluído só com os 7 requisitos e o checklist acima; estas etapas não bloqueiam os próximos desafios. A ideia é transformar o exercício numa ferramenta que um pequeno negócio use de verdade.
 
 ### Etapa 2: deixar útil
 

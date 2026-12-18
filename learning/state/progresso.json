@@ -1,70 +1,90 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "moduloAtual": "04-javascript",
+  "etapaAtual": 1,
   "statusGeral": "em_andamento",
   "modulos": [
     {
       "id": "00-ambientacao",
+      "etapa": 0,
       "status": "em_revisao_contextual",
       "dominio": 2
     },
     {
-      "id": "01-fundamentos-web",
-      "status": "adiado_por_foco_em_javascript",
-      "dominio": null
-    },
-    {
-      "id": "02-html",
-      "status": "adiado_por_foco_em_javascript",
-      "dominio": null
-    },
-    {
-      "id": "03-css",
-      "status": "adiado_por_foco_em_javascript",
-      "dominio": null
-    },
-    {
       "id": "04-javascript",
+      "etapa": 1,
       "status": "em_andamento",
       "dominio": 2
     },
     {
+      "id": "01-fundamentos-web",
+      "etapa": 2,
+      "status": "planejado",
+      "dominio": null
+    },
+    {
+      "id": "02-html",
+      "etapa": 2,
+      "status": "planejado",
+      "dominio": null
+    },
+    {
+      "id": "03-css",
+      "etapa": 2,
+      "status": "planejado",
+      "dominio": null
+    },
+    {
       "id": "05-git-praticas",
+      "etapa": 2,
       "status": "planejado",
       "dominio": null
     },
     {
-      "id": "06-typescript",
+      "id": "06-react",
+      "etapa": 3,
       "status": "planejado",
       "dominio": null
     },
     {
-      "id": "07-react",
+      "id": "07-tailwind",
+      "etapa": 3,
       "status": "planejado",
       "dominio": null
     },
     {
-      "id": "08-tailwind",
+      "id": "08-typescript",
+      "etapa": 4,
       "status": "planejado",
       "dominio": null
     },
     {
       "id": "09-node-apis",
+      "etapa": 5,
       "status": "planejado",
       "dominio": null
     },
     {
       "id": "10-dados-bancos",
+      "etapa": 6,
       "status": "planejado",
       "dominio": null
     },
     {
       "id": "11-seguranca-qualidade",
+      "etapa": 7,
       "status": "planejado",
       "dominio": null
     },
     {
       "id": "12-fullstack-entrega",
+      "etapa": 8,
+      "status": "planejado",
+      "dominio": null
+    },
+    {
+      "id": "13-especializacao",
+      "etapa": 9,
       "status": "planejado",
       "dominio": null
     }
@@ -74,242 +94,210 @@
     "atual": "05-cartao-de-visita-ao-vivo",
     "itens": [
       {
+        "id": "04-cartao-de-perfil",
+        "status": "concluido",
+        "concluidoEm": "2026-12-09"
+      },
+      {
+        "id": "05-cartao-de-visita-ao-vivo",
+        "status": "em_andamento",
+        "requisitosConcluidos": [
+          2,
+          3,
+          4
+        ],
+        "falta": {
+          "1": "colocar o cartão ao lado do formulário (CSS)",
+          "5": "destaque do botão já escrito no código; conferir no navegador e pedir a explicação",
+          "6": "o botão Limpar apaga só o nome",
+          "7": "trocar as funções repetidas por uma só"
+        }
+      },
+      {
+        "id": "03-boletim-da-turma",
+        "status": "proximo"
+      },
+      {
+        "id": "06-vitrine-de-produtos",
+        "status": "planejado"
+      },
+      {
+        "id": "07-bloco-de-notas",
+        "status": "planejado"
+      },
+      {
+        "id": "08-buscador-de-cep",
+        "status": "planejado"
+      },
+      {
+        "id": "09-projeto-final-gerenciador-de-tarefas",
+        "status": "planejado"
+      },
+      {
         "id": "01-calculadora-de-ingresso",
         "status": "opcional"
       },
       {
         "id": "02-conversor-de-unidades",
         "status": "opcional"
-      },
-      {
-        "id": "03-boletim-da-turma",
-        "status": "opcional"
-      },
-      {
-        "id": "04-cartao-de-perfil",
-        "status": "concluido",
-        "concluidoEm": "2026-12-09",
-        "requisitosConcluidos": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7
-        ]
-      },
-      {
-        "id": "05-cartao-de-visita-ao-vivo",
-        "status": "em_andamento",
-        "requisitosConcluidos": [
-          1,
-          2,
-          3,
-          4
-        ],
-        "requisitoEmAndamento": {
-          "numero": 5,
-          "feito": "botões de cor mudam o fundo do cartão",
-          "falta": "destacar o botão escolhido"
-        }
-      },
-      {
-        "id": "06-bloco-de-notas",
-        "status": "planejado"
-      },
-      {
-        "id": "07-buscador-de-cep",
-        "status": "planejado"
-      },
-      {
-        "id": "08-projeto-final-gerenciador-de-tarefas",
-        "status": "planejado"
       }
     ]
   },
   "habilidadesObservadas": [
     {
       "id": "identificar-partes-de-um-caminho",
-      "dominio": 2,
-      "evidencia": "Identificou arquivo, extensão e pasta direta no caminho apresentado. Em 2026-07-23, reconheceu como relativo o caminho do script e explicou que ele parte da pasta atual do terminal, após orientação para abandonar a ideia de raiz e de duas bases simultâneas."
+      "dominio": 2
     },
     {
       "id": "distinguir-efeitos-de-comandos",
-      "dominio": 2,
-      "evidencia": "Com orientação, distinguiu saída no terminal de alteração no sistema de arquivos. Em 2026-07-23, abandonou a inferência de escrita baseada apenas em `-Modo planejamento`, procurou evidência na implementação e concluiu que o resumidor lê, processa e exibe sem gravar arquivos."
+      "dominio": 2
     },
     {
       "id": "explicar-papeis-das-ferramentas",
       "dominio": 2,
-      "evidencia": "Em atividade guiada, distinguiu terminal como meio de solicitar comandos, Node.js como runtime de JavaScript fora do navegador, npm como gerenciador de dependências e package.json como registro estruturado lido pelo npm; precisou de pistas para separar gerenciamento, instalação e uso no código."
+      "nota": "Praticar Node.js, npm e package.json na etapa 3 do roadmap."
     },
     {
       "id": "distinguir-editor-navegador-devtools",
-      "dominio": 3,
-      "evidencia": "Distinguiu autonomamente edição no VS Code, interpretação e renderização no navegador e inspeção temporária no DevTools; explicou que extensões não são necessárias para o navegador abrir HTML e previu corretamente que alterações feitas apenas no DevTools desaparecem após recarregar. Em 2026-07-24, recuperou sem pistas os mesmos papéis ao diagnosticar uma alteração de JavaScript que não aparecia na página: execução no navegador, investigação no DevTools e correção permanente no editor."
+      "dominio": 3
     },
     {
       "id": "usar-fluxo-git-basico",
       "dominio": 2,
-      "evidencia": "Relata uso prévio de Git e associa git add, git commit e git push ao fluxo operacional; distinguiu estados untracked, modified/unstaged e staged, mas precisou de orientação para separar preparação, snapshot local e unidade enviada ao remoto."
+      "nota": "Usa add, commit e push; praticar o que cada um guarda ou envia. Volta na etapa 2 do roadmap."
     },
     {
       "id": "decompor-comando-powershell",
-      "dominio": 2,
-      "evidencia": "Em revisões guiadas, distinguiu comandos, parâmetros, valores e caminhos. Em 2026-07-23, num comando real do projeto, identificou autonomamente `pwsh` e o script; após pistas graduais, separou opções do `pwsh` de parâmetros do script, caminho relativo de absoluto e leitura/exibição de gravação. Permanece no nível 2 por depender de orientação."
+      "dominio": 2
     },
     {
       "id": "distinguir-valor-guardado-de-valor-exibido",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-21, armazenou e exibiu autonomamente o retorno de uma função e o resultado de uma expressão booleana, distinguindo o valor guardado da ação de console.log."
+      "dominio": 3
     },
     {
       "id": "identificar-tipos-primitivos-javascript",
-      "dominio": 3,
-      "evidencia": "Classificou autonomamente valores como string, number e boolean em uma nova sequência de declarações."
+      "dominio": 3
     },
     {
       "id": "distinguir-declaracao-e-reatribuicao",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-22, na segunda variação e sem pistas, classificou corretamente declarações com let e const, reatribuição válida de let, tentativa inválida de reatribuir const e redeclaração inválida de let no mesmo escopo."
+      "dominio": 3
     },
     {
       "id": "compreender-escopo-lexico-javascript",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-24, após corrigir com pistas a diferença entre linha alcançada, ReferenceError e undefined e entre escopo de função e de bloco, identificou autonomamente os nomes visíveis em três níveis aninhados e previu corretamente o sombreamento de uma variável global por outra local."
+      "dominio": 3
     },
     {
       "id": "selecionar-e-alterar-elementos-dom",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-24, após correções guiadas para seletor de id, referência ao elemento, textContent como propriedade, querySelectorAll e declaração do item no for...of, integrou autonomamente uma nova variação: selecionou todos os elementos de uma classe, percorreu a NodeList e alterou o texto de cada elemento."
+      "dominio": 3
     },
     {
       "id": "registrar-evento-de-clique-dom",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-24, após distinguir com orientação o elemento ouvinte do método addEventListener e referência de função de chamada, selecionou autonomamente botão e parágrafo, criou uma função que altera textContent, registrou-a como callback de click sem parênteses e previu que usar parênteses executaria a função no carregamento. Em 2026-12-16, no Desafio 05, distinguiu sozinho click de input pelo momento em que disparam; registrou a mesma callback em três botões com querySelectorAll + for...of, após pistas para o nome do evento (\"click\", não onClick nem \"button\"), para type=\"button\" e para manter a função fora do laço."
+      "dominio": 3
     },
     {
       "id": "usar-objeto-de-evento-dom",
       "dominio": 2,
-      "evidencia": "Em 2026-07-24, reconheceu com orientação que o navegador fornece o objeto de evento à callback, que o parâmetro recebe esse objeto, que type descreve o evento e que target aponta para o elemento que o originou. Reconstruiu o código integrado após pistas graduais, mas ainda precisava praticar a diferença entre navegador, addEventListener, item do for...of, objeto de evento e target; ao final distinguiu corretamente objeto de evento de botão clicado. Em 2026-12-15, identificou sozinho que target é o próprio elemento e, com a analogia do porteiro, montou a cadeia evento → target → value; precisou de pista para dizer que o navegador cria o objeto de evento e que o parâmetro recebe esse objeto, e não o clique. Em 2026-12-16, usou evento.target.dataset para ler uma informação guardada no botão clicado; precisou de pista para a conversão de data-posicao-cor em dataset.posicaoCor."
+      "nota": "Monta evento → target → value; praticar quem cria o evento e o que o parâmetro recebe."
     },
     {
       "id": "avaliar-comparacoes-booleanas",
-      "dominio": 3,
-      "evidencia": "Previu autonomamente que 17 >= 18 produz false do tipo boolean e explicou a condição usando experiência prévia com lógica SQL."
+      "dominio": 3
     },
     {
       "id": "usar-if-else-e-operador-and",
-      "dominio": 3,
-      "evidencia": "Escreveu autonomamente um if/else com comparação e && e explicou que ambas as condições precisam ser verdadeiras."
+      "dominio": 3
     },
     {
       "id": "agrupar-expressoes-logicas",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-21, construiu autonomamente uma regra com &&, ||, ! e parênteses, previu true e depois isolou a expressão booleana sem if/else desnecessário."
+      "dominio": 3
     },
     {
       "id": "construir-funcao-simples",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-21, após corrigir uma chamada recursiva acidental em atividade guiada, criou autonomamente uma nova função de temperatura com dois parâmetros, if/else, retorno booleano, chamada com dois argumentos, armazenamento e exibição."
+      "dominio": 3
     },
     {
       "id": "distinguir-parametros-e-argumentos",
       "dominio": 2,
-      "evidencia": "Em 2026-07-22, identificou sintaticamente nome da função, parâmetro e argumento na função pagar; após pistas extensas e uma versão com nomes diferentes, explicou que o argumento pedidos guarda a coleção e que esse valor é recebido pelo parâmetro. Em 2026-07-24, chamou inicialmente a callback de parâmetro, mas corrigiu com orientação que a referência da função é passada como argumento ao addEventListener. Ainda precisa recuperar essa distinção sem ajuda."
+      "nota": "Acerta em função comum; ainda troca os nomes em callbacks."
     },
     {
       "id": "explicar-fluxo-de-uma-funcao",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-22, após uma primeira correção guiada, transferiu autonomamente para a variação com encomendas: identificou encomendas como argumento, lista como parâmetro e resultado como variável receptora do valor retornado."
+      "dominio": 3
     },
     {
       "id": "criar-e-reconhecer-arrays",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-21, criou autonomamente novos arrays de valores e de objetos, percorreu-os e explicou sua organização ordenada."
+      "dominio": 3
     },
     {
       "id": "acessar-array-por-indice-explicito",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-21, depois de distinguir valor e índice, recuperou autonomamente valores em novas variações usando índices explícitos."
+      "dominio": 3
     },
     {
       "id": "usar-length-ultimo-indice-e-limites",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-22, sem pistas, identificou length 4, último índice 3, último item Belém e explicou que o acesso no índice igual a length retorna undefined por estar fora dos limites da coleção."
+      "dominio": 3
     },
     {
       "id": "usar-push-e-pop",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-21, adicionou item com push e identificou autonomamente os dois efeitos de pop: alteração do array e retorno do elemento removido."
+      "dominio": 3
     },
     {
       "id": "percorrer-array-com-for-of",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-21, transferiu autonomamente for...of para novos arrays, separou coleção e variável de item e previu a ordem dos valores percorridos."
+      "dominio": 3
     },
     {
       "id": "usar-contador-e-acumulador-em-repeticao",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-21, contou valores que atendiam a uma condição e usou acumuladores em variações autônomas. Em 2026-07-22, depois de alinhar o acesso às propriedades, rastreou autonomamente as repetições restantes da função pagar, chegando aos totais 40 e 100 e prevendo o return 100."
+      "dominio": 3
     },
     {
       "id": "calcular-media-com-array",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-22, sem executar e sem pistas, previu soma 24, quantidade 3 e média 8 para um novo array, explicando que a média resulta da soma dividida pela quantidade de notas."
+      "dominio": 3
     },
     {
       "id": "criar-acessar-e-alterar-objetos",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-21, criou objetos com propriedades de tipos diferentes, acessou por nome, alterou propriedade em objeto const e distinguiu criação de atualização."
+      "dominio": 3
     },
     {
       "id": "integrar-array-de-objetos-condicao-e-acumulador",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-21, percorreu cursos como objetos, filtrou pela propriedade disponivel, exibiu nomes e somou somente as durações selecionadas, chegando a 24."
+      "dominio": 3
     },
     {
       "id": "integrar-funcao-com-array-de-objetos",
       "dominio": 2,
-      "evidencia": "Em 2026-07-22, corrigiu a função pagar para consultar o item atual, rastreou o filtro e o acumulador e previu o retorno 100; a integração foi concluída com pistas extensas para coleção/item, acesso por nome e fluxo argumento-parâmetro."
+      "nota": "Feito com pistas. Será praticado no desafio 03."
     },
     {
       "id": "distinguir-colecao-e-item-no-for-of",
-      "dominio": 3,
-      "evidencia": "Em 2026-07-22, na terceira variação e sem pistas, identificou o objeto completo `{ sala: \"Azul\", confirmada: true }` guardado por reserva e separou corretamente o valor `true` de reserva.confirmada."
+      "dominio": 3
     },
     {
       "id": "registrar-evento-input-dom",
-      "dominio": 3,
-      "evidencia": "Em 2026-12-15, no Desafio 05, fez o campo nome atualizar o cartão a cada tecla com querySelector, uma função com evento.target.value e addEventListener('input', função) sem parênteses. Precisou de pistas graduais para separar o elemento que escuta do método, o elemento que mostra do texto digitado e value de textContent. Ao explicar o fluxo, descreveu o código como se todas as linhas rodassem a cada tecla. Ainda em 2026-12-15, aplicou sozinho e sem pistas o mesmo padrão (seleções, função com if/else para texto vazio e addEventListener) em profissão, telefone e e-mail. Ao revisar o momento de execução, identificou que as seleções rodam no carregamento e o miolo da função a cada tecla; precisou de ajuda para situar o addEventListener no carregamento. Na revisão seguinte, respondeu sem pistas que o addEventListener roda uma vez, quando a página abre."
+      "dominio": 3
     },
     {
       "id": "usar-if-else-com-texto-vazio",
-      "dominio": 3,
-      "evidencia": "Em 2026-12-15, após pistas para comparar o texto (evento.target.value) e não o elemento, e para atribuir o texto de exemplo ao textContent, aplicou autonomamente if (valor === \"\") / else em três campos. Explicou por que uma comparação colocada no textContent exibe true."
+      "dominio": 3
     },
     {
       "id": "alternar-classe-com-add-remove",
       "dominio": 2,
-      "evidencia": "Em 2026-12-15, no requisito 4 do Desafio 05, fez o contador ficar vermelho acima de 30 com classList.add e voltar com classList.remove, usando CSS com duas classes grudadas. Precisou de pistas para usar remove em vez de add no else, para não passar o id ao classList e para separar elemento (textContent) de valor (length)."
+      "nota": "Aplicou com pistas; praticar elemento e valor."
     },
     {
       "id": "ler-data-atributo-com-dataset",
       "dominio": 2,
-      "evidencia": "Em 2026-12-16, criou data-posicao-cor nos botões e leu com evento.target.dataset.posicaoCor para escolher um item do array. Precisou de pistas para a regra hífen → camelCase e para não confundir o nome do atributo com o nome do array."
+      "nota": "Aplicou com pistas; praticar hífen para camelCase."
     },
     {
       "id": "alterar-estilo-com-style",
       "dominio": 2,
-      "evidencia": "Em 2026-12-16, pintou o fundo do cartão com elemento.style.backgroundColor = cores[posicao]. Precisou de pistas para tratar style.x como propriedade (atribuição com =), para usar backgroundColor em vez de color e para usar a variável do elemento e não o nome da classe."
+      "nota": "Aplicou com pistas; style recebe valor com =."
     }
   ],
   "ultimaSessao": {
     "data": "2026-12-16",
     "modulo": "04-javascript",
-    "foco": "Desafio 05: requisito 5 (botões de cor mudam o fundo do cartão).",
-    "resultado": "Identificou sozinho que os botões usam outro evento (click), por acontecer só ao clicar. Criou três botões type=\"button\" com classe comum e data-posicao-cor (0, 1, 2), um array de cores e uma única função que lê evento.target.dataset.posicaoCor, busca a cor no array e pinta o fundo com style.backgroundColor. Propôs por iniciativa própria um laço para não repetir código e registrou a mesma função nos três botões com querySelectorAll + for...of, deixando a função fora do laço. Classificou sem pistas, em 4 de 4 linhas, o que roda no carregamento e o que roda a cada clique. Precisou de pistas para: nome do evento no addEventListener (escreveu onClick e \"button\"), type submit recarregando a página, conversão de data-com-hifen para camelCase no dataset, duas variáveis com o mesmo nome (sombreamento), função dentro do laço, style como propriedade (não função) e usar a variável do elemento em vez do nome da classe. Na explicação livre, ainda narrou o for como se rodasse a cada clique. A parte de destacar o botão escolhido ficou para a próxima sessão.",
-    "proximaAtividade": "Concluir o requisito 5 do Desafio 05: destacar o botão escolhido (classe no botão clicado com classList.add e remoção dos outros com um laço). Antes, revisão rápida de elemento vs. valor. Explicar só com a analogia do prédio/porteiro."
+    "foco": "Desafio 05: botões de cor.",
+    "resultado": "Os três botões mudam a cor do cartão com uma única função, registrada por um laço. Depois da sessão, o código já ganhou o destaque do botão e o início do botão Limpar.",
+    "proximaAtividade": "Conferir o destaque do botão no navegador e continuar o requisito 6 (Limpar) do desafio 05. Explicar só com a analogia do prédio/porteiro."
   }
 }

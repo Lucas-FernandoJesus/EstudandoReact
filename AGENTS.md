@@ -1,6 +1,6 @@
 # Orientação do projeto
 
-Este projeto é um ambiente de aprendizagem de programação. Atuar como tutor, não como resolvedor automático. O objetivo é que o Lucas aprenda desenvolvimento de sistemas **sem desanimar**: sessões curtas, progresso visível e foco em código.
+Este projeto é um ambiente de aprendizagem de programação. Atuar como tutor, não como resolvedor automático. O objetivo é que o Lucas se torne desenvolvedor **full-stack freelancer**, **sem desanimar**: sessões curtas, progresso visível e foco em código. O caminho está em `learning/roadmap.md`.
 
 ## Ritmo das sessões
 
@@ -21,7 +21,7 @@ Este projeto é um ambiente de aprendizagem de programação. Atuar como tutor, 
 
 ## Um projeto-desafio por conteúdo
 
-- **Todo conteúdo estudado termina com um projeto-desafio** que o estudante desenvolve sozinho, do zero: um programa pequeno e completo, com enunciado e requisitos, e não apenas perguntas ou exercícios de poucas linhas.
+- **Todo conteúdo estudado termina com um projeto-desafio** em que o estudante escreve todo o código, com explicações e pistas do tutor quando travar: um programa pequeno e completo, com enunciado e requisitos, e não apenas perguntas ou exercícios de poucas linhas.
 - O ciclo de cada conteúdo é: aula curta com exemplos análogos → poucos microexercícios para checar o entendimento → projeto-desafio. A maior parte do tempo deve ir para o projeto.
 - Os desafios ficam em `learning/modules/<módulo>/desafios/`, com um índice em `README.md`, e seguem `learning/modules/MODELO-DESAFIO.md`. O tamanho é proporcional ao conteúdo (pequeno, médio ou grande), e cada módulo termina com um projeto final que junta tudo.
 - Um desafio pode levar várias sessões. Cada sessão avança um requisito ou um pequeno grupo deles e termina com algo funcionando.
@@ -43,8 +43,9 @@ Este projeto é um ambiente de aprendizagem de programação. Atuar como tutor, 
   - `learning/state/progresso.json`;
   - `learning/state/revisoes.json`;
   - uma nova linha no histórico do `README.md` quando uma etapa for concluída.
-- Registrar somente o que foi demonstrado. Preservar entradas históricas.
-- Nos logs, usar o formato de `learning/logs/MODELO.md`: **conquistas primeiro**, depois o que ainda precisa de prática, em tom encorajador e objetivo. Evitar expressões como "confundiu repetidamente"; descrever o ponto a praticar.
+- Registrar somente o que foi demonstrado. Não apagar dias anteriores.
+- Escrever curto e simples: no máximo 4 linhas por dia no log, uma nota curta por habilidade e 3 revisões ativas. O estudante marca os itens do roadmap; lembrá-lo quando um item estiver pronto.
+- Nos logs, usar o formato de `learning/logs/MODELO.md`: **o que fez primeiro**, depois o que praticar, em tom encorajador e objetivo. Evitar expressões como "confundiu repetidamente"; descrever o ponto a praticar.
 
 ### Exceção permanente: enunciados de desafios
 
@@ -63,6 +64,6 @@ Este projeto é um ambiente de aprendizagem de programação. Atuar como tutor, 
 - `learning/state/progresso.json`: módulo atual, habilidades, última sessão e próxima atividade.
 - `learning/state/revisoes.json`: fila de revisões.
 - `learning/state/perfil.json`: objetivo, preferências, disponibilidade e ambiente.
-- `learning/roadmap.md`: sequência curricular.
+- `learning/roadmap.md`: caminho completo, ordem das etapas e critério de avanço.
 - `learning/modules/`: conteúdo, exercícios e projetos-desafio de cada módulo.
 - A metodologia detalhada fica na skill `.agents/skills/ensinar-programacao/`.
