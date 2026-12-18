@@ -32,7 +32,8 @@
     "exigirAutorizacaoParaInstalarOuAtualizar": true,
     "exigirAutorizacaoParaAcoesExternasOuDestrutivas": true,
     "excecoesPermanentes": [
-      "salvamento de progresso nos caminhos autorizados"
+      "salvamento de progresso nos caminhos autorizados",
+      "criação e ajuste de enunciados em learning/modules/<módulo>/desafios/"
     ]
   },
   "ambienteObservado": {
@@ -51,5 +52,5 @@
       "Em 2026-12-06 o projeto foi simplificado: auditoria mensal, subagentes e scripts de preparação em PowerShell/Python foram removidos. Para estudar bastam VS Code, navegador e Node.js."
     ]
   },
-  "atualizadoEm": "2026-12-06"
+  "atualizadoEm": "2026-12-18"
 }

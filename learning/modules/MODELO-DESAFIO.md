@@ -10,6 +10,7 @@ Use esta estrutura para criar `learning/modules/<módulo>/desafios/NN-nome.md`.
 **Conteúdo:** tema que este desafio fixa.
 **Tamanho:** pequeno (1 a 2 sessões) | médio (2 a 4 sessões) | grande (4 a 8 sessões).
 **Pasta do código:** `projetos/<módulo>/NN-nome/`
+**Situação:** conteúdo futuro | próximo conteúdo | conteúdo atual | concluído em AAAA-MM-DD | revisão opcional.
 
 ## A história
 

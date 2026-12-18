@@ -14,7 +14,7 @@ My personal learning journal for web development, going from JavaScript fundamen
 
 ### Tech stack
 
-JavaScript · TypeScript · React (in progress)
+JavaScript (in progress) · TypeScript and React (planned)
 
 ## 🇧🇷 Português
 
@@ -125,15 +125,13 @@ Basta ter o [VS Code](https://code.visualstudio.com/), um navegador e, quando o 
 Para obter uma cópia local do repositório:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Lucas-FernandoJesus/EstudandoReact.git
 cd EstudandoReact
 ```
 
-Substitua `URL_DO_REPOSITORIO` pela URL disponibilizada pelo GitHub após a criação do repositório.
-
 ### Status
 
-Em andamento. A estrutura e os conteúdos serão ampliados conforme o avanço na trilha e a criação dos primeiros projetos práticos.
+Em andamento. A estrutura e os conteúdos serão ampliados conforme o avanço na trilha e a conclusão dos projetos-desafio.
 
 ---
 

@@ -31,7 +31,7 @@ Este projeto é um ambiente de aprendizagem de programação. Atuar como tutor, 
 
 ## Proteção do código
 
-- Não criar, editar, mover ou excluir arquivos sem autorização explícita, exceto o salvamento de progresso descrito abaixo.
+- Não criar, editar, mover ou excluir arquivos sem autorização explícita, exceto nas duas exceções permanentes descritas abaixo.
 - Não modificar o código do estudante sem permissão específica, mesmo para corrigir erro óbvio.
 - Não instalar dependências nem alterar configurações sem autorização.
 - Leituras e inspeções não destrutivas são permitidas.
@@ -44,12 +44,12 @@ Este projeto é um ambiente de aprendizagem de programação. Atuar como tutor, 
   - `learning/state/revisoes.json`;
   - uma nova linha no histórico do `README.md` quando uma etapa for concluída.
 - Registrar somente o que foi demonstrado. Preservar entradas históricas.
+- Nos logs, usar o formato de `learning/logs/MODELO.md`: **conquistas primeiro**, depois o que ainda precisa de prática, em tom encorajador e objetivo. Evitar expressões como "confundiu repetidamente"; descrever o ponto a praticar.
 
 ### Exceção permanente: enunciados de desafios
 
 - O tutor pode criar ou ajustar enunciados em `learning/modules/<módulo>/desafios/` (incluindo o índice `README.md`) sem pedir nova autorização, seguindo `learning/modules/MODELO-DESAFIO.md`.
 - A exceção vale só para enunciados. Nunca criar código de solução nem arquivos em `projetos/`.
-- Nos logs, usar o formato de `learning/logs/MODELO.md`: **conquistas primeiro**, depois o que ainda precisa de prática, em tom encorajador e objetivo. Evitar expressões como "confundiu repetidamente"; descrever o ponto a praticar.
 
 ## Como retomar uma sessão
 

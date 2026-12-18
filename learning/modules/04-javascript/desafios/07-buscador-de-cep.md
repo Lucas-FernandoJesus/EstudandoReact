@@ -11,8 +11,8 @@ Formulários de cadastro ficam muito melhores quando a pessoa digita o CEP e o e
 
 ## Requisitos obrigatórios
 
-1. Um formulário de endereço com CEP, rua, bairro, cidade e estado.
-2. Ao sair do campo de CEP (ou clicar em "Buscar"), o programa consulta a ViaCEP e preenche os outros campos.
+1. Um formulário de endereço com CEP, rua, número, bairro, cidade e estado.
+2. Ao sair do campo de CEP (ou clicar em "Buscar"), o programa consulta a ViaCEP e preenche rua, bairro, cidade e estado.
 3. Enquanto a busca acontece, aparece "Buscando..." e o botão fica desativado.
 4. CEP com formato inválido (sem 8 dígitos) mostra um aviso **sem** consultar a API.
 5. CEP com formato válido que não existe mostra "CEP não encontrado".

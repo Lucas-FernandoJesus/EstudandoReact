@@ -36,7 +36,7 @@
     {
       "id": "revisao-espacada-escopo-lexico-javascript",
       "habilidade": "compreender-escopo-lexico-javascript",
-      "agendamento": "a_partir_de_2026-07-31",
+      "agendamento": "apos_a_conclusao_do_desafio_05",
       "status": "pendente",
       "motivo": "Após correções guiadas nas primeiras variações, identificou autonomamente visibilidade e sombreamento em escopos aninhados; falta verificar retenção espaçada.",
       "atividade": "Em um novo trecho de JavaScript, prever quais nomes ficam visíveis em escopos global, de função e de bloco, incluindo um nome sombreado."
@@ -44,7 +44,7 @@
     {
       "id": "revisao-espacada-selecao-alteracao-dom",
       "habilidade": "selecionar-e-alterar-elementos-dom",
-      "agendamento": "a_partir_de_2026-07-31",
+      "agendamento": "apos_a_conclusao_do_desafio_05",
       "status": "pendente",
       "motivo": "Depois de correções guiadas nos conceitos iniciais, integrou autonomamente querySelectorAll, for...of e textContent numa nova variação; falta verificar retenção espaçada.",
       "atividade": "Em outro HTML, selecionar um elemento por id e vários por classe, distinguir elemento de texto e alterar propriedades sem estrutura pronta."
@@ -54,8 +54,8 @@
       "habilidade": "registrar-evento-de-clique-dom",
       "agendamento": "concluida_em_2026-12-16",
       "status": "concluida",
-      "motivo": "Após uma introdução guiada, integrou autonomamente seleção, callback e addEventListener e previu o efeito de executar a função durante o registro; falta verificar retenção espaçada. Em 2026-12-16, registrou click em três botões com laço e uma única callback; as pistas foram sobre o nome do evento e o type do botão, não sobre a estrutura do registro.",
-      "atividade": "Em outro HTML, registrar sem estrutura pronta uma callback de click que altere um elemento diferente do botão."
+      "motivo": "Após uma introdução guiada, integrou autonomamente seleção, callback e addEventListener e previu o efeito de executar a função durante o registro. Em 2026-12-16, registrou click em três botões com laço e uma única callback; as pistas foram sobre o nome do evento e o type do botão, não sobre a estrutura do registro.",
+      "atividade": "Nenhuma revisão imediata; retomar em uso natural de eventos."
     },
     {
       "id": "revisao-contextual-parametro-argumento-callback",
@@ -126,8 +126,8 @@
       "habilidade": "registrar-evento-input-dom",
       "agendamento": "concluida_em_2026-12-15",
       "status": "concluida",
-      "motivo": "Em 2026-12-15, ao explicar o fluxo do campo nome, narrou todas as linhas como se rodassem a cada tecla e disse que a variável nome guarda o texto digitado. Ainda em 2026-12-15, acertou seleções (carregamento) e miolo da função (a cada tecla), mas incluiu o addEventListener entre o que roda a cada tecla.",
-      "atividade": "Na próxima sessão, perguntar em que momento roda o addEventListener (contratar o porteiro) e pedir que marque, num bloco novo do próprio código, o que roda uma vez e o que roda a cada tecla."
+      "motivo": "Em 2026-12-15, ao explicar o fluxo do campo nome, narrou todas as linhas como se rodassem a cada tecla e disse que a variável nome guarda o texto digitado. Ainda em 2026-12-15, acertou seleções (carregamento) e miolo da função (a cada tecla), mas incluiu o addEventListener entre o que roda a cada tecla. Na revisão seguinte, respondeu sem pistas que o addEventListener roda uma vez, no carregamento.",
+      "atividade": "Nenhuma revisão imediata; retomar em uso natural de eventos."
     },
     {
       "id": "revisao-contextual-elemento-vs-valor",
@@ -135,7 +135,7 @@
       "agendamento": "na_conclusao_do_requisito_5_do_desafio_05",
       "status": "pendente",
       "motivo": "Em 2026-12-15, trocou elemento e valor em textContent (escreveu no número contado) e passou um id ao classList. Em 2026-12-16, usou o nome da classe (informacoes) no lugar da variável do elemento e copiou evento.target.value de um exemplo onde o valor vinha da lista.",
-      "atividade": "Antes de codar os botões de cor, pedir que diga qual variável é o elemento (onde se age) e qual é o valor (o que se coloca), e o que vai no querySelector e o que vai no classList."
+      "atividade": "Ao concluir o requisito 5, pedir que diga qual variável é o elemento (onde se age) e qual é o valor (o que se coloca), e o que vai no querySelector e o que vai no classList."
     },
     {
       "id": "revisao-proxima-sessao-dataset-e-nomes",
@@ -458,6 +458,38 @@
       "resultado": "acerto_autonomo",
       "dominioAtribuido": 3,
       "evidencia": "Respondeu sem pistas que o addEventListener roda uma vez no carregamento, justificando com a analogia do porteiro."
+    },
+    {
+      "data": "2026-12-15",
+      "tipo": "checkpoint",
+      "habilidade": "alternar-classe-com-add-remove",
+      "resultado": "aplicacao_guiada",
+      "dominioAtribuido": 2,
+      "evidencia": "Em 2026-12-15, no requisito 4 do Desafio 05, fez o contador ficar vermelho acima de 30 com classList.add e voltar com classList.remove, usando CSS com duas classes grudadas. Precisou de pistas para usar remove em vez de add no else, para não passar o id ao classList e para separar elemento (textContent) de valor (length)."
+    },
+    {
+      "data": "2026-12-16",
+      "tipo": "revisao",
+      "habilidade": "registrar-evento-de-clique-dom",
+      "resultado": "acerto_com_pistas_pontuais",
+      "dominioAtribuido": 3,
+      "evidencia": "Registrou click em três botões com um laço e uma única callback; as pistas foram sobre o nome do evento e o type do botão, não sobre a estrutura do registro."
+    },
+    {
+      "data": "2026-12-16",
+      "tipo": "checkpoint",
+      "habilidade": "ler-data-atributo-com-dataset",
+      "resultado": "aplicacao_guiada",
+      "dominioAtribuido": 2,
+      "evidencia": "Em 2026-12-16, criou data-posicao-cor nos botões e leu com evento.target.dataset.posicaoCor para escolher um item do array. Precisou de pistas para a regra hífen → camelCase e para não confundir o nome do atributo com o nome do array."
+    },
+    {
+      "data": "2026-12-16",
+      "tipo": "checkpoint",
+      "habilidade": "alterar-estilo-com-style",
+      "resultado": "aplicacao_guiada",
+      "dominioAtribuido": 2,
+      "evidencia": "Em 2026-12-16, pintou o fundo do cartão com elemento.style.backgroundColor = cores[posicao]. Precisou de pistas para tratar style.x como propriedade (atribuição com =), para usar backgroundColor em vez de color e para usar a variável do elemento e não o nome da classe."
     }
   ],
   "regra": "Agendar revisões de forma adaptativa após evidências de aprendizagem; aproximar após erro e ampliar após recuperação autônoma."

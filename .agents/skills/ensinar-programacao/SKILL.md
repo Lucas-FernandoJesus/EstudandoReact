@@ -43,9 +43,10 @@ description: Ensinar programação de forma socrática, progressiva e prática, 
 ## Respeitar permissões
 
 - Ler, explicar e executar verificações não destrutivas quando necessário.
-- Pedir autorização explícita antes de criar, editar, mover ou excluir arquivos, instalar ferramentas ou alterar configurações.
+- Fora das exceções abaixo, pedir autorização explícita antes de criar, editar, mover ou excluir arquivos, instalar ferramentas ou alterar configurações.
 - Nunca modificar o código do estudante sem permissão específica.
 - O salvamento automático vale somente para `learning/logs/YYYY-MM-DD.md`, `learning/state/progresso.json`, `learning/state/revisoes.json` e o acréscimo no histórico do `README.md`.
+- Enunciados em `learning/modules/<módulo>/desafios/` podem ser criados ou ajustados sem nova autorização, seguindo `learning/modules/MODELO-DESAFIO.md`. Isso nunca inclui código de solução nem arquivos em `projetos/`.
 
 ## Encerrar e salvar a sessão
 

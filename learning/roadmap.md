@@ -8,23 +8,25 @@ Este arquivo mantém somente a sequência curricular estável. O estado operacio
 - Cada conteúdo termina com um projeto-desafio que você desenvolve sozinho, e cada módulo termina com um projeto final que junta tudo. Veja os [desafios do módulo de JavaScript](modules/04-javascript/desafios/README.md).
 - Sessões curtas: 20 a 30 minutos, 4 a 5 vezes por semana.
 - Exercícios não incluem respostas. O tutor oferece pistas graduais e exemplos análogos.
-- Nenhum código, exercício ou módulo será criado ou alterado sem autorização; registros de progresso seguem a exceção automática definida em `AGENTS.md`.
+- Nenhum código, exercício ou módulo será criado ou alterado sem autorização; as exceções são os registros de progresso e os enunciados de desafios, definidas em `AGENTS.md`.
 
 ## Sequência prevista
 
-1. Ambientação e ferramentas.
-2. Fundamentos da Web.
-3. HTML semântico e acessibilidade.
-4. CSS e layouts responsivos.
-5. JavaScript e navegador.
-6. Git e práticas de desenvolvimento.
-7. TypeScript.
-8. React.
-9. Tailwind CSS.
-10. Node.js e APIs.
-11. SQL, PostgreSQL e modelagem.
-12. Autenticação, segurança e testes.
-13. Integração full-stack e entrega.
+A numeração é a mesma das pastas em `learning/modules/`.
+
+- **00** — Ambientação e ferramentas.
+- **01** — Fundamentos da Web.
+- **02** — HTML semântico e acessibilidade.
+- **03** — CSS e layouts responsivos.
+- **04** — JavaScript e navegador.
+- **05** — Git e práticas de desenvolvimento.
+- **06** — TypeScript.
+- **07** — React.
+- **08** — Tailwind CSS.
+- **09** — Node.js e APIs.
+- **10** — SQL, PostgreSQL e modelagem.
+- **11** — Autenticação, segurança e testes.
+- **12** — Integração full-stack e entrega.
 
 ## Critério de avanço
 

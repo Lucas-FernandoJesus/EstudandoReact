@@ -13,7 +13,7 @@ Uma professora tem as notas da turma numa planilha e quer saber rapidamente quem
 
 1. A turma é um array com pelo menos 6 alunos. Cada aluno é um objeto com `nome` e um array `notas` (4 notas de 0 a 10).
 2. Calcule a média de cada aluno.
-3. Classifique cada aluno: média 7 ou mais é "Aprovado", de 5 a 6.9 é "Recuperação", abaixo de 5 é "Reprovado".
+3. Classifique cada aluno: média 7 ou mais é "Aprovado", de 5 até menos de 7 é "Recuperação", abaixo de 5 é "Reprovado".
 4. Mostre no console uma linha por aluno: "Ana — média 8.3 — Aprovado".
 5. Mostre quantos alunos ficaram em cada situação.
 6. Mostre o nome e a média do aluno com a maior média.

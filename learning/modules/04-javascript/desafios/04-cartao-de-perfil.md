@@ -3,7 +3,7 @@
 **Conteúdo:** DOM: selecionar elementos (`querySelector`, `querySelectorAll`) e alterar texto, atributos e classes.
 **Tamanho:** pequeno (1 a 2 sessões).
 **Pasta do código:** `projetos/04-javascript/04-cartao-de-perfil/`
-**Situação:** recomendado para a retomada. Você já estudou o conteúdo e o HTML/CSS é o seu ponto forte, então é uma vitória rápida.
+**Situação:** concluído em 2026-12-09.
 
 ## A história
 
@@ -35,6 +35,6 @@ Você quer um cartão de perfil para o seu portfólio, mas não quer editar o HT
 
 ## Como saber que terminou
 
-- [ ] Os 7 requisitos funcionam.
-- [ ] Código salvo na pasta do projeto.
-- [ ] Você consegue explicar a diferença entre o elemento selecionado e o texto dentro dele.
+- [x] Os 7 requisitos funcionam.
+- [x] Código salvo na pasta do projeto.
+- [x] Você consegue explicar a diferença entre o elemento selecionado e o texto dentro dele.
