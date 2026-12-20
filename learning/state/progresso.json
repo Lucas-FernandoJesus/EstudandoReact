@@ -297,7 +297,7 @@
     "data": "2026-12-20",
     "modulo": "01-javascript",
     "foco": "Desafio 05: requisito 7 concluído (função única).",
-    "resultado": "Com pistas, trocou as quatro funções dos campos por atualizaInformacoes, criou o objeto com os textos de exemplo e o acessou com evento.target.name. Colocou o contador em um if que só vale para o campo Nome. Achou e corrigiu sozinho a variável trocada no contador.",
-    "proximaAtividade": "Requisito 1 do desafio 05 (último): colocar o formulário ao lado do cartão com CSS e estilizar campos, textos e botões. Depois, explicar o caminho completo da digitação até o cartão."
+    "resultado": "Com pistas, trocou as quatro funções dos campos por atualizaInformacoes, criou o objeto com os textos de exemplo e o acessou com evento.target.name. Como extra, levou o contador aos quatro campos, montando o endereço com name + \"TotalCaracteres\", e o Limpar zera todos. Achou sozinho a variável trocada no contador.",
+    "proximaAtividade": "Aquecimento: recriar no topo as variáveis nome, profissao, telefone e email, que o Limpar usa (hoje funciona só pelas globais automáticas do navegador). Depois, requisito 1 do desafio 05 (último): colocar o formulário ao lado do cartão com CSS e estilizar campos, textos e botões. Depois, explicar o caminho completo da digitação até o cartão."
   }
 }

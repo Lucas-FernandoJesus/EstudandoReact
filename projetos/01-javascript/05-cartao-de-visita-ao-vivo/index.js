@@ -4,33 +4,41 @@ const informacoes = {
   telefone: "Seu telefone aqui",
   email: "Seu e-mail aqui",
 };
-const nome = document.querySelector("#nome");
 const nomeFormulario = document.querySelector("#form-nome");
 const nomeTotalCaracteres = document.querySelector("#nomeTotalCaracteres");
-const profissao = document.querySelector("#profissao");
-const telefone = document.querySelector("#telefone");
+
 const profissaoFormulario = document.querySelector("#form-profissao");
+const profissaoTotalCaracteres = document.querySelector(
+  "#profissaoTotalCaracteres",
+);
+
 const telefoneFormulario = document.querySelector("#form-telefone");
-const email = document.querySelector("#email");
+const telefoneTotalCaracteres = document.querySelector(
+  "#telefoneTotalCaracteres",
+);
+
 const emailFormulario = document.querySelector("#form-email");
+const emailTotalCaracteres = document.querySelector("#emailTotalCaracteres");
 
 function atualizaInformacoes(evento) {
   const mostraInformacoes = "#" + evento.target.name;
   const elementoInformacoes = document.querySelector(mostraInformacoes);
+  const encontraInformacoes = document.querySelector(
+    "#" + evento.target.name + "TotalCaracteres",
+  );
+
   const contaNome = evento.target.value.length;
   if (evento.target.value === "") {
     elementoInformacoes.textContent = informacoes[evento.target.name];
   } else {
     elementoInformacoes.textContent = evento.target.value;
   }
-  if (evento.target.name === "nome") {
-    if (contaNome > 30) {
-      nomeTotalCaracteres.classList.add("caracteres-vermelho");
-    } else {
-      nomeTotalCaracteres.classList.remove("caracteres-vermelho");
-    }
-    nomeTotalCaracteres.textContent = contaNome + "/30 caracteres";
+  if (contaNome > 30) {
+    encontraInformacoes.classList.add("caracteres-vermelho");
+  } else {
+    encontraInformacoes.classList.remove("caracteres-vermelho");
   }
+  encontraInformacoes.textContent = contaNome + "/30 caracteres";
 }
 nomeFormulario.addEventListener("input", atualizaInformacoes);
 profissaoFormulario.addEventListener("input", atualizaInformacoes);
@@ -63,7 +71,14 @@ function limpaCartaoInfo() {
   telefone.textContent = "Seu telefone aqui";
   emailFormulario.value = "";
   email.textContent = "Seu e-mail aqui";
+
   nomeTotalCaracteres.textContent = "0/30 caracteres";
   nomeTotalCaracteres.classList.remove("caracteres-vermelho");
+  profissaoTotalCaracteres.textContent = "0/30 caracteres";
+  profissaoTotalCaracteres.classList.remove("caracteres-vermelho");
+  telefoneTotalCaracteres.textContent = "0/30 caracteres";
+  telefoneTotalCaracteres.classList.remove("caracteres-vermelho");
+  emailTotalCaracteres.textContent = "0/30 caracteres";
+  emailTotalCaracteres.classList.remove("caracteres-vermelho");
 }
 limpaCartao.addEventListener("click", limpaCartaoInfo);
