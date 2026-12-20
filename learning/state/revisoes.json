@@ -10,25 +10,21 @@
       "atividade": "Contar o caminho de um clique: quem cria o evento, o que o parâmetro recebe, o que é target e o que roda no carregamento ou no clique. Incluir: quem é o target no campo, no botão de cor e no Limpar."
     },
     {
-      "id": "elemento-e-valor",
-      "habilidade": "alternar-classe-com-add-remove",
-      "quando": "requisito_7_do_desafio_05",
-      "status": "pendente",
-      "atividade": "Diante de um campo, dizer o que é evento.target, evento.target.name e evento.target.value."
-    },
-    {
       "id": "parametro-e-argumento",
       "habilidade": "distinguir-parametros-e-argumentos",
       "quando": "desafio_03",
       "status": "pendente",
       "atividade": "Apontar argumento, parâmetro e retorno em uma chamada escrita por ele."
+    },
+    {
+      "id": "data-atributo",
+      "habilidade": "ler-data-atributo-com-dataset",
+      "quando": "fim_do_desafio_05",
+      "status": "pendente",
+      "atividade": "Dizer como data-posicao-cor do HTML é lido no JavaScript com dataset e por que o nome muda."
     }
   ],
   "depois": [
-    {
-      "habilidade": "ler-data-atributo-com-dataset",
-      "quando": "fim_do_desafio_05"
-    },
     {
       "habilidade": "compreender-escopo-lexico-javascript",
       "quando": "desafio_03"

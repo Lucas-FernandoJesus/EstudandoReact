@@ -106,11 +106,11 @@
           3,
           4,
           5,
-          6
+          6,
+          7
         ],
         "falta": {
-          "1": "colocar o cartão ao lado do formulário (CSS)",
-          "7": "em andamento: já monta \"#\" + evento.target.name em atualizaTelefone (teste); falta achar o elemento, o texto de exemplo de cada campo e registrar a função única nos quatro campos"
+          "1": "colocar o cartão ao lado do formulário (CSS)"
         }
       },
       {
@@ -197,7 +197,7 @@
     {
       "id": "usar-objeto-de-evento-dom",
       "dominio": 2,
-      "nota": "Acertou sozinho o target no clique do Amarelo e no campo Telefone. Praticar target (elemento), name (qual campo) e value (texto digitado)."
+      "nota": "Explicou target, name e value e usou os três na função única. Praticar contar o caminho completo da digitação até o cartão."
     },
     {
       "id": "avaliar-comparacoes-booleanas",
@@ -294,10 +294,10 @@
     }
   ],
   "ultimaSessao": {
-    "data": "2026-12-18",
+    "data": "2026-12-20",
     "modulo": "01-javascript",
-    "foco": "Desafio 05: requisitos 5 e 6 concluídos; início do 7.",
-    "resultado": "Destaque do botão de cor conferido no navegador. Com pistas, ligou o Limpar ao botão certo, juntou tudo em uma função e trocou length solto por texto fixo. Estendeu sozinho o Limpar aos quatro campos. No requisito 7, identificou o que muda entre as funções (elemento e texto de exemplo) e, com pistas, montou o endereço do elemento a partir do name.",
-    "proximaAtividade": "Requisito 7 do desafio 05: em atualizaTelefone, usar o endereço montado em um querySelector, guardar em elementoCartao e conferir no Console. Depois, usar esse elemento no if/else. Lembrar de apagar o console.log de teste. Por fim, requisito 1 (CSS)."
+    "foco": "Desafio 05: requisito 7 concluído (função única).",
+    "resultado": "Com pistas, trocou as quatro funções dos campos por atualizaInformacoes, criou o objeto com os textos de exemplo e o acessou com evento.target.name. Colocou o contador em um if que só vale para o campo Nome. Achou e corrigiu sozinho a variável trocada no contador.",
+    "proximaAtividade": "Requisito 1 do desafio 05 (último): colocar o formulário ao lado do cartão com CSS e estilizar campos, textos e botões. Depois, explicar o caminho completo da digitação até o cartão."
   }
 }

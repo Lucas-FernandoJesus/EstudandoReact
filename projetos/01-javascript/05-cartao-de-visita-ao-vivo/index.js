@@ -1,58 +1,42 @@
+const informacoes = {
+  nome: "Seu nome aqui",
+  profissao: "Sua profissão aqui",
+  telefone: "Seu telefone aqui",
+  email: "Seu e-mail aqui",
+};
 const nome = document.querySelector("#nome");
 const nomeFormulario = document.querySelector("#form-nome");
 const nomeTotalCaracteres = document.querySelector("#nomeTotalCaracteres");
-function atualizaNome(evento) {
-  const contaNome = evento.target.value.length;
-  if (contaNome > 30) {
-    nomeTotalCaracteres.classList.add("caracteres-vermelho");
-  } else {
-    nomeTotalCaracteres.classList.remove("caracteres-vermelho");
-  }
-
-  if (evento.target.value === "") {
-    nome.textContent = "Seu nome aqui";
-  } else {
-    nome.textContent = evento.target.value;
-  }
-
-  nomeTotalCaracteres.textContent = contaNome + "/30 caracteres";
-}
-nomeFormulario.addEventListener("input", atualizaNome);
-
 const profissao = document.querySelector("#profissao");
-const profissaoFormulario = document.querySelector("#form-profissao");
-function atualizaProfissao(evento) {
-  if (evento.target.value === "") {
-    profissao.textContent = "Sua profissão aqui";
-  } else {
-    profissao.textContent = evento.target.value;
-  }
-}
-profissaoFormulario.addEventListener("input", atualizaProfissao);
-
 const telefone = document.querySelector("#telefone");
+const profissaoFormulario = document.querySelector("#form-profissao");
 const telefoneFormulario = document.querySelector("#form-telefone");
-function atualizaTelefone(evento) {
-  if (evento.target.value === "") {
-    telefone.textContent = "Seu telefone aqui";
-  } else {
-    telefone.textContent = evento.target.value;
-  }
-  const mostraTelefone = "#" + evento.target.name;
-  console.log(mostraTelefone);
-}
-telefoneFormulario.addEventListener("input", atualizaTelefone);
-
 const email = document.querySelector("#email");
 const emailFormulario = document.querySelector("#form-email");
-function atualizaEmail(evento) {
+
+function atualizaInformacoes(evento) {
+  const mostraInformacoes = "#" + evento.target.name;
+  const elementoInformacoes = document.querySelector(mostraInformacoes);
+  const contaNome = evento.target.value.length;
   if (evento.target.value === "") {
-    email.textContent = "Seu e-mail aqui";
+    elementoInformacoes.textContent = informacoes[evento.target.name];
   } else {
-    email.textContent = evento.target.value;
+    elementoInformacoes.textContent = evento.target.value;
+  }
+  if (evento.target.name === "nome") {
+    if (contaNome > 30) {
+      nomeTotalCaracteres.classList.add("caracteres-vermelho");
+    } else {
+      nomeTotalCaracteres.classList.remove("caracteres-vermelho");
+    }
+    nomeTotalCaracteres.textContent = contaNome + "/30 caracteres";
   }
 }
-emailFormulario.addEventListener("input", atualizaEmail);
+nomeFormulario.addEventListener("input", atualizaInformacoes);
+profissaoFormulario.addEventListener("input", atualizaInformacoes);
+telefoneFormulario.addEventListener("input", atualizaInformacoes);
+emailFormulario.addEventListener("input", atualizaInformacoes);
+
 const percoreCores = document.querySelectorAll(".botao-cores");
 const guardaCor = ["green", "yellow", "red"];
 const pintaCartao = document.querySelector(".informacoes");

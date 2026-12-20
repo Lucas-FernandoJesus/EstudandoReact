@@ -60,6 +60,7 @@ O estado operacional não é duplicado neste arquivo para evitar resumos desatua
 | 09/12/2026 | **Desafio 04 concluído:** cartão de perfil preenchido pelo JavaScript |
 | 15/12/2026 | Desafio 05: cartão de visita que muda enquanto digito, com contador de letras |
 | 18/12/2026 | Desafio 05: botões de cor com destaque e botão Limpar |
+| 20/12/2026 | Desafio 05: uma única função para os quatro campos |
 
 ### Metodologia de aprendizagem
 
