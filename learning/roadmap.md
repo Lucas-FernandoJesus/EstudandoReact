@@ -231,7 +231,7 @@ Para não se perder, ignore por enquanto: Angular, Vue, Docker, Kubernetes, micr
 
 ## Etapas e pastas
 
-As pastas em `learning/modules/` usam outra numeração, criada antes deste roadmap.
+As pastas em `learning/modules/` seguem a ordem de estudo. Uma etapa pode ter mais de uma pasta.
 
 | Etapa | Pastas |
 | --- | --- |
