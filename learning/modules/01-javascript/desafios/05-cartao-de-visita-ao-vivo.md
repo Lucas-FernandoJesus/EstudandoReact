@@ -3,7 +3,7 @@
 **Conteúdo:** eventos: `addEventListener`, `click`, `input`, objeto de evento (`type`, `target`, `target.value`).
 **Tamanho:** médio (2 a 4 sessões).
 **Pasta do código:** `projetos/01-javascript/05-cartao-de-visita-ao-vivo/`
-**Situação:** conteúdo atual.
+**Situação:** concluído em 20/12/2026.
 
 ## A história
 

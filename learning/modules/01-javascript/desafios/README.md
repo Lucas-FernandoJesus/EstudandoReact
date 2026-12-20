@@ -7,8 +7,8 @@ Cada conteúdo termina com um projeto seu. O tutor explica, dá pistas quando vo
 | Ordem | Desafio | O que pratica | Tamanho | Situação |
 | --- | --- | --- | --- | --- |
 | 1 | [04 — Cartão de perfil](04-cartao-de-perfil.md) | Mudar a página com JavaScript | Pequeno | Concluído ✅ (09/12/2026) |
-| 2 | [05 — Cartão de visita ao vivo](05-cartao-de-visita-ao-vivo.md) | Eventos | Médio | **Fazendo agora** 👈 |
-| 3 | [03 — Boletim da turma](03-boletim-da-turma.md) | Funções com `return`, arrays e objetos | Médio | Próximo |
+| 2 | [05 — Cartão de visita ao vivo](05-cartao-de-visita-ao-vivo.md) | Eventos | Médio | Concluído ✅ (20/12/2026) |
+| 3 | [03 — Boletim da turma](03-boletim-da-turma.md) | Funções com `return`, arrays e objetos | Médio | **Fazendo agora** 👈 |
 | 4 | [06 — Vitrine de produtos](06-vitrine-de-produtos.md) | Arrow functions, `map`, `filter`, `find` | Médio | Futuro |
 | 5 | [07 — Bloco de notas](07-bloco-de-notas.md) | JSON e `localStorage` | Médio | Futuro |
 | 6 | [08 — Buscador de CEP](08-buscador-de-cep.md) | `fetch`, `async/await` e erros | Médio | Futuro |

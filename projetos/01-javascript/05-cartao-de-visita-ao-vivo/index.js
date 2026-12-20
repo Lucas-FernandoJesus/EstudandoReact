@@ -4,19 +4,23 @@ const informacoes = {
   telefone: "Seu telefone aqui",
   email: "Seu e-mail aqui",
 };
+const nome = document.querySelector("#nome");
 const nomeFormulario = document.querySelector("#form-nome");
 const nomeTotalCaracteres = document.querySelector("#nomeTotalCaracteres");
 
+const profissao = document.querySelector("#profissao");
 const profissaoFormulario = document.querySelector("#form-profissao");
 const profissaoTotalCaracteres = document.querySelector(
   "#profissaoTotalCaracteres",
 );
 
+const telefone = document.querySelector("#telefone");
 const telefoneFormulario = document.querySelector("#form-telefone");
 const telefoneTotalCaracteres = document.querySelector(
   "#telefoneTotalCaracteres",
 );
 
+const email = document.querySelector("#email");
 const emailFormulario = document.querySelector("#form-email");
 const emailTotalCaracteres = document.querySelector("#emailTotalCaracteres");
 
