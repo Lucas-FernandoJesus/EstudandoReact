@@ -2,7 +2,7 @@
 
 **Conteúdo:** criar e remover elementos, JSON e `localStorage`.
 **Tamanho:** médio (2 a 3 sessões), em duas partes.
-**Pasta do código:** `projetos/04-javascript/07-bloco-de-notas/`
+**Pasta do código:** `projetos/01-javascript/07-bloco-de-notas/`
 **Situação:** conteúdo futuro.
 
 ## A história

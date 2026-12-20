@@ -2,7 +2,7 @@
 
 **Destino:** criar sozinho um sistema completo (tela, servidor e banco de dados), colocar no ar e vender esse serviço como freelancer.
 
-**Você está aqui:** Etapa 1, JavaScript, no [desafio 05](modules/04-javascript/desafios/05-cartao-de-visita-ao-vivo.md).
+**Você está aqui:** Etapa 1, JavaScript, no [desafio 05](modules/01-javascript/desafios/05-cartao-de-visita-ao-vivo.md).
 
 ## O caminho em uma tabela
 
@@ -55,7 +55,7 @@
 - [ ] 08: Buscador de CEP
 - [ ] 09: Gerenciador de tarefas (projeto final)
 
-Os enunciados estão na [lista de desafios](modules/04-javascript/desafios/README.md). Pelo tamanho deles, faltam de 14 a 23 sessões, cerca de 3 a 6 semanas no ritmo de 4 a 5 sessões por semana.
+Os enunciados estão na [lista de desafios](modules/01-javascript/desafios/README.md). Pelo tamanho deles, faltam de 14 a 23 sessões, cerca de 3 a 6 semanas no ritmo de 4 a 5 sessões por semana.
 
 **Pronto quando:** o gerenciador de tarefas estiver publicado e você souber explicar o caminho de um clique até a mudança na tela.
 
@@ -235,8 +235,8 @@ As pastas em `learning/modules/` usam outra numeração, criada antes deste road
 
 | Etapa | Pastas |
 | --- | --- |
-| 1 | `04-javascript` |
-| 2 | `01-fundamentos-web`, `02-html`, `03-css`, `05-git-praticas` |
+| 1 | `01-javascript` |
+| 2 | `02-fundamentos-web`, `03-html`, `04-css`, `05-git-praticas` |
 | 3 | `06-react`, `07-tailwind` |
 | 4 | `08-typescript` |
 | 5 | `09-node-apis` |
@@ -245,4 +245,4 @@ As pastas em `learning/modules/` usam outra numeração, criada antes deste road
 | 8 | `12-fullstack-entrega` |
 | 9 | `13-especializacao` |
 
-Só `00-ambientacao` e `04-javascript` existem hoje. As outras são criadas quando a etapa começar.
+Só `00-ambientacao` e `01-javascript` existem hoje. As outras são criadas quando a etapa começar.

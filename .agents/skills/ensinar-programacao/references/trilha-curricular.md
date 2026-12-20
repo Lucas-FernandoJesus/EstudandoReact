@@ -10,21 +10,21 @@ Critério: navegar no projeto, executar verificações não destrutivas e explic
 
 # Etapa 1
 
-## 04 — JavaScript
+## 01 — JavaScript
 
 Valores, variáveis, operadores, condicionais, repetições, funções, arrays, objetos, escopo, arrow functions, `map`, `filter`, `find`, desestruturação, spread, DOM, eventos, módulos, JSON, Fetch, promessas, `async`/`await`, erros e depuração.
 
 # Etapa 2
 
-## 01 — Fundamentos da Web
+## 02 — Fundamentos da Web
 
 Cliente e servidor, HTTP em nível conceitual, URL, navegador, página estática, separação entre estrutura, estilo e comportamento.
 
-## 02 — HTML
+## 03 — HTML
 
 Documento, semântica, texto, links, imagens, listas, tabelas, formulários, validação nativa e acessibilidade.
 
-## 03 — CSS
+## 04 — CSS
 
 Cascata, especificidade, box model, unidades, tipografia, cores, Flexbox, Grid, responsividade, estados e organização de estilos.
 

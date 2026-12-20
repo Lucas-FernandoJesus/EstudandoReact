@@ -2,7 +2,7 @@
 
 **Conteúdo:** arrow functions, `map`, `filter`, `find`, template strings, desestruturação e spread.
 **Tamanho:** médio (2 a 3 sessões).
-**Pasta do código:** `projetos/04-javascript/06-vitrine-de-produtos/`
+**Pasta do código:** `projetos/01-javascript/06-vitrine-de-produtos/`
 **Situação:** conteúdo futuro.
 
 ## A história

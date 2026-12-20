@@ -2,7 +2,7 @@
 
 **Conteúdo:** `fetch`, promessas, `async`/`await`, tratamento de erros (`try`/`catch`) e depuração.
 **Tamanho:** médio (2 a 4 sessões).
-**Pasta do código:** `projetos/04-javascript/08-buscador-de-cep/`
+**Pasta do código:** `projetos/01-javascript/08-buscador-de-cep/`
 **Situação:** conteúdo futuro.
 
 ## A história

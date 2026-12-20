@@ -94,7 +94,7 @@ O avanço não depende de um prazo fixo. Cada habilidade é revisada até que po
 
 ### Ritmo de estudo
 
-Sessões curtas, de 20 a 30 minutos, 4 a 5 vezes por semana. Cada conteúdo estudado termina com um **projeto-desafio** em que eu escrevo o código, com explicações e pistas de um tutor quando preciso, e cada módulo termina com um projeto final. Veja os [desafios do módulo de JavaScript](learning/modules/04-javascript/desafios/README.md).
+Sessões curtas, de 20 a 30 minutos, 4 a 5 vezes por semana. Cada conteúdo estudado termina com um **projeto-desafio** em que eu escrevo o código, com explicações e pistas de um tutor quando preciso, e cada módulo termina com um projeto final. Veja os [desafios do módulo de JavaScript](learning/modules/01-javascript/desafios/README.md).
 
 ### Como acompanhar o projeto
 

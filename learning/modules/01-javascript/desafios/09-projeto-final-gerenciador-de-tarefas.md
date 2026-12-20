@@ -2,7 +2,7 @@
 
 **Conteúdo:** tudo o que foi estudado no módulo, mais módulos JavaScript (`import`/`export`).
 **Tamanho:** grande (5 a 8 sessões).
-**Pasta do código:** `projetos/04-javascript/09-gerenciador-de-tarefas/`
+**Pasta do código:** `projetos/01-javascript/09-gerenciador-de-tarefas/`
 **Situação:** fecha o módulo de JavaScript. Depois, ele será refeito em React na etapa 3 do [roadmap](../../../roadmap.md).
 
 ## A história

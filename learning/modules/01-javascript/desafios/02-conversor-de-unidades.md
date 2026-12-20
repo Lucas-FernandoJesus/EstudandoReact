@@ -2,7 +2,7 @@
 
 **Conteúdo:** funções, parâmetros, argumentos e `return`.
 **Tamanho:** pequeno (1 a 2 sessões).
-**Pasta do código:** `projetos/04-javascript/02-conversor-de-unidades/`
+**Pasta do código:** `projetos/01-javascript/02-conversor-de-unidades/`
 **Situação:** revisão opcional (conteúdo já estudado).
 
 ## A história

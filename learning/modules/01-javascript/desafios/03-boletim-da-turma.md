@@ -2,7 +2,7 @@
 
 **Conteúdo:** funções com parâmetros e `return`, arrays, objetos, `for...of`, contadores, acumuladores e escopo.
 **Tamanho:** médio (2 a 3 sessões).
-**Pasta do código:** `projetos/04-javascript/03-boletim-da-turma/`
+**Pasta do código:** `projetos/01-javascript/03-boletim-da-turma/`
 **Situação:** próximo, logo depois do desafio 05.
 
 ## A história

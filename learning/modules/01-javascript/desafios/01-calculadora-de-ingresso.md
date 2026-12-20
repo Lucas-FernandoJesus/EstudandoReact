@@ -2,7 +2,7 @@
 
 **Conteúdo:** valores, variáveis, operadores, comparações e `if`/`else` com `&&`, `||` e `!`.
 **Tamanho:** pequeno (1 a 2 sessões).
-**Pasta do código:** `projetos/04-javascript/01-calculadora-de-ingresso/`
+**Pasta do código:** `projetos/01-javascript/01-calculadora-de-ingresso/`
 **Situação:** revisão opcional (conteúdo já estudado).
 
 ## A história

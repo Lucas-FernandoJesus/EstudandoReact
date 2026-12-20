@@ -2,7 +2,7 @@
 
 **Conteúdo:** DOM: selecionar elementos (`querySelector`, `querySelectorAll`) e alterar texto, atributos e classes.
 **Tamanho:** pequeno (1 a 2 sessões).
-**Pasta do código:** `projetos/04-javascript/04-cartao-de-perfil/`
+**Pasta do código:** `projetos/01-javascript/04-cartao-de-perfil/`
 **Situação:** concluído em 2026-12-09.
 
 ## A história
