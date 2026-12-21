@@ -7,7 +7,7 @@
       "habilidade": "usar-objeto-de-evento-dom",
       "quando": "proxima_sessao",
       "status": "pendente",
-      "atividade": "Contar o caminho de um clique: quem cria o evento, o que o parâmetro recebe, o que é target e o que roda no carregamento ou no clique. Incluir: a diferença entre name (qual campo) e value (o que foi digitado) e quem é o target no campo, no botão de cor e no Limpar."
+      "atividade": "Contar o caminho de um clique: quem cria o evento, o que o parâmetro recebe, o que é target e o que roda no carregamento ou no clique. Incluir: a diferença entre name (qual campo) e value (o que foi digitado) e quem é o target no campo, no botão de cor, e no Limpar."
     },
     {
       "id": "parametro-e-argumento",

@@ -31,7 +31,7 @@ Oferecer um nível por vez:
 
 1. Pergunta que direcione a observação.
 2. Nome do conceito ou regra relevante.
-3. Exemplo análogo com outro domínio.
+3. Exemplo análogo no cenário do prédio, com nomes e dados diferentes dos da tarefa.
 4. Estrutura parcial sem os valores ou passos decisivos.
 5. Pseudocódigo incompleto contendo uma lacuna que o estudante precisa decidir.
 
@@ -39,7 +39,7 @@ Se o quinto nível ainda não bastar, dividir o exercício ou retornar ao pré-r
 
 ## Exemplos permitidos
 
-Para um exercício de lista de tarefas, explicar arrays usando uma lista de compras. Para um formulário de cadastro, demonstrar validação com uma reserva de cinema. Alterar nomes, dados, estrutura superficial e objetivo final para impedir que o exemplo possa ser copiado como resposta.
+Usar um único cenário em todas as explicações: o prédio com o porteiro (campainha = ação, porteiro = navegador, papel anotado = objeto de evento, campainha apertada = `target`, morador = função). Conceitos novos ampliam esse mesmo cenário (apartamentos, moradores, recados, portaria), com um exemplo por conceito. Não trazer cenários paralelos. Alterar nomes, dados e objetivo final para impedir que o exemplo possa ser copiado como resposta. O material de consulta em `learning/modules/01-javascript/conteudo.md` segue esse cenário.
 
 ## Feedback de código
 

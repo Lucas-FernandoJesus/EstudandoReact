@@ -18,6 +18,4 @@ O 03 vem depois do 05 porque firma as funções com `return`, usadas em todos os
 
 **Opcionais**, se quiser reforçar a base: [01 — Calculadora de ingresso](01-calculadora-de-ingresso.md) e [02 — Conversor de unidades](02-conversor-de-unidades.md).
 
-O desafio 05 também tem [etapas extras](05-cartao-de-visita-ao-vivo.md#depois-do-desafio-do-exercício-ao-projeto-real) para virar uma ferramenta usada por um negócio real.
-
 O código fica em `projetos/01-javascript/`. O caminho exato está em cada enunciado.

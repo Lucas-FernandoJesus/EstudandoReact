@@ -2,7 +2,7 @@
 
 **Destino:** criar sozinho um sistema completo (tela, servidor e banco de dados), colocar no ar e vender esse serviço como freelancer.
 
-**Você está aqui:** Etapa 1, JavaScript, no [desafio 05](modules/01-javascript/desafios/05-cartao-de-visita-ao-vivo.md).
+**Você está aqui:** Etapa 1, JavaScript, no [desafio 03](modules/01-javascript/desafios/03-boletim-da-turma.md).
 
 ## O caminho em uma tabela
 
@@ -55,7 +55,7 @@
 - [ ] 08: Buscador de CEP
 - [ ] 09: Gerenciador de tarefas (projeto final)
 
-Os enunciados estão na [lista de desafios](modules/01-javascript/desafios/README.md). Pelo tamanho deles, faltam de 14 a 23 sessões, cerca de 3 a 6 semanas no ritmo de 4 a 5 sessões por semana.
+Os enunciados estão na [lista de desafios](modules/01-javascript/desafios/README.md). Pelo tamanho deles, faltam de 13 a 21 sessões, cerca de 3 a 5 semanas no ritmo de 4 a 5 sessões por semana.
 
 **Pronto quando:** o gerenciador de tarefas estiver publicado e você souber explicar o caminho de um clique até a mudança na tela.
 

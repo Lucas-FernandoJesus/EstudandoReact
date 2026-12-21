@@ -281,13 +281,18 @@
       "id": "alterar-estilo-com-style",
       "dominio": 2,
       "nota": "Aplicou com pistas; style recebe valor com =."
+    },
+    {
+      "id": "montar-texto-com-valor-de-campo",
+      "dominio": 2,
+      "nota": "Montou o link do WhatsApp com pistas; praticar escolher o campo do formulário, e não o texto do cartão."
     }
   ],
   "ultimaSessao": {
-    "data": "2026-12-20",
+    "data": "2026-12-21",
     "modulo": "01-javascript",
-    "foco": "Desafio 05 concluído: função única, CSS e caminho da digitação até o cartão.",
-    "resultado": "Trocou as quatro funções dos campos por atualizaInformacoes, recriou as variáveis do topo e colocou o formulário ao lado do cartão com flex. Explicou o caminho da digitação com pistas e comprovou a diferença entre name e value trocando um pelo outro na página.",
+    "foco": "Renomeação do repositório e um botão do WhatsApp no cartão do desafio 05, fora dos requisitos.",
+    "resultado": "Atualizou o remoto do Git para fullstack-journey. Criou o botão e a função abreWhats, que monta https://wa.me/ + telefoneFormulario.value e abre com window.open. Fez com pistas, tirou o parâmetro evento que não usava e testou com um número real.",
     "proximaAtividade": "Aquecimento: em um campo do cartão, dizer sem pistas o que valem name e value. Depois, começar o desafio 03 (boletim da turma) pelo requisito 1: criar o array com os alunos."
   }
 }

@@ -46,3 +46,4 @@ e uma explicação curta, com suas palavras, de como o programa funciona.
 - O contexto deve ser diferente dos exemplos usados nas aulas.
 - Dividir em sessões de 20 a 30 minutos: cada requisito, ou pequeno grupo de requisitos, cabe em uma sessão.
 - Sempre pedir algo visível (tela ou saída clara no console).
+- Ficar dentro do conteúdo da etapa do roadmap. Não acrescentar seções além das deste modelo (publicação, cliente real, posts em redes sociais), nem como opcionais.
