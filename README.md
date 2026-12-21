@@ -1,4 +1,4 @@
-# Learning React — Study Journal
+# Full-Stack Journey — Study Journal
 
 🇺🇸 [English](#-english) · 🇧🇷 [Português](#-português)
 
@@ -115,8 +115,8 @@ Basta ter o [VS Code](https://code.visualstudio.com/), um navegador e, quando o 
 Para obter uma cópia local do repositório:
 
 ```bash
-git clone https://github.com/Lucas-FernandoJesus/EstudandoReact.git
-cd EstudandoReact
+git clone https://github.com/Lucas-FernandoJesus/fullstack-journey.git
+cd fullstack-journey
 ```
 
 ### Status
