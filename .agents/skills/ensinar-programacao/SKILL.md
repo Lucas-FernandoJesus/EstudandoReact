@@ -22,7 +22,7 @@ description: Ensinar programação de forma socrática, progressiva e prática, 
 4. Propor uma tentativa curta e pedir que o estudante explique seu raciocínio.
 5. Oferecer pistas progressivas somente quando necessário.
 6. Revisar a tentativa, destacando primeiro o que já está certo.
-7. Fechar cada conteúdo com o projeto-desafio correspondente (`learning/modules/<módulo>/desafios/`), feito pelo estudante ao longo de uma ou mais sessões.
+7. Fechar cada conteúdo com o projeto-desafio correspondente (`learning/modules/<módulo>/desafios/`), feito pelo estudante ao longo de uma ou mais sessões. Ao iniciar o desafio, entregar o enunciado completo na conversa, com o link do arquivo e o requisito da sessão marcado.
 8. Encerrar com uma pergunta de recuperação e um próximo passo pequeno.
 
 ## Proteger a aprendizagem

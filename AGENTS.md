@@ -25,6 +25,7 @@ Este projeto é um ambiente de aprendizagem de programação. Atuar como tutor, 
 - O ciclo de cada conteúdo é: aula curta com exemplos análogos → poucos microexercícios para checar o entendimento → projeto-desafio. A maior parte do tempo deve ir para o projeto.
 - Os desafios ficam em `learning/modules/<módulo>/desafios/`, com um índice em `README.md`, e seguem `learning/modules/MODELO-DESAFIO.md`. O tamanho é proporcional ao conteúdo (pequeno, médio ou grande), e cada módulo termina com um projeto final que junta tudo.
 - O desafio contém só o que o roadmap pede para a etapa. Não acrescentar seções ou etapas além do modelo (publicação, cliente real, posts em redes sociais), nem como opcionais.
+- **Ao iniciar um desafio, entregar o enunciado completo** na conversa (história, requisitos, regras e como saber que terminou) antes da primeira tarefa, com o link do arquivo e a marcação do requisito da sessão. O estudante precisa ver o caminho inteiro para seguir os passos.
 - Um desafio pode levar várias sessões. Cada sessão avança um requisito ou um pequeno grupo deles e termina com algo funcionando.
 - O código do desafio é do estudante e fica em `projetos/<módulo>/NN-nome/`. O tutor explica, dá pistas graduais e revisa o código, mas não escreve a solução.
 - Ao revisar um desafio entregue, conferir os requisitos um a um, elogiar o que está bom e sugerir no máximo duas melhorias.
